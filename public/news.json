@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:39:08.505587+00:00",
+  "updated_at": "2026-11-30T03:17:22.225949+00:00",
   "count": 47,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-24/6b05091544f06native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822816+00:00",
+      "time_iso": "2026-11-30T03:17:19.839141+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,7 +21,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644287366.html",
       "team": "URU",
-      "time": "1分钟前",
+      "time": "5小时前",
       "time_iso": "2026-11-29T21:39:08.505132+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -34,7 +34,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a4b480e3f9native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.823719+00:00",
+      "time_iso": "2026-11-30T03:17:19.840194+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,7 +45,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644279810.html",
       "team": "",
-      "time": "1分钟前",
+      "time": "5小时前",
       "time_iso": "2026-11-29T21:39:08.505220+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -58,7 +58,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.824057+00:00",
+      "time_iso": "2026-11-30T03:17:19.840590+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -69,7 +69,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644257376.html",
       "team": "",
-      "time": "8小时前",
+      "time": "14小时前",
       "time_iso": "2026-11-29T13:10:36.131807+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -81,7 +81,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0ab2fc64e37native.htm",
       "team": "",
-      "time": "18小时前",
+      "time": "1天前",
       "time_iso": "2026-11-29T02:56:04.057349+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -93,7 +93,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644257312.html",
       "team": "",
-      "time": "8小时前",
+      "time": "14小时前",
       "time_iso": "2026-11-29T13:10:36.131877+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -105,7 +105,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-11-20/6b0049c77037enative.htm",
       "team": "",
-      "time": "18小时前",
+      "time": "1天前",
       "time_iso": "2026-11-29T02:56:04.059516+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -117,56 +117,8 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644256329.html",
       "team": "MEX",
-      "time": "8小时前",
+      "time": "14小时前",
       "time_iso": "2026-11-29T13:10:36.131927+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "72f2ffb0b3",
-      "category": "hot",
-      "title": "赵松源读梁仕宇U17世界杯憧憬：全力以赴毫无保留，拿冠军！",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0c13ec70f05native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.821449+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "869bef93b0",
-      "category": "hot",
-      "title": "赛前曾2-1击败国少！洪都拉斯U17世界杯三连败0分0进球出局",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644255631.html",
-      "team": "",
-      "time": "8小时前",
-      "time_iso": "2026-11-29T13:10:36.131967+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "5865f9419a",
-      "category": "hot",
-      "title": "老邝晒邝兆镭万项童年合影📷17岁的愿望？邝兆镭：世界杯进四强",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0c01aa11fbdnative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.821558+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "1e84d17b53",
-      "category": "hot",
-      "title": "记者：帕雷德斯决定不从阿根廷国家队退役，禁赛结束愿回归",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644255019.html",
-      "team": "ARG",
-      "time": "8小时前",
-      "time_iso": "2026-11-29T13:10:36.132022+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -178,7 +130,55 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0bec8f45f07native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.821592+00:00",
+      "time_iso": "2026-11-30T03:17:19.837897+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "869bef93b0",
+      "category": "hot",
+      "title": "赛前曾2-1击败国少！洪都拉斯U17世界杯三连败0分0进球出局",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644255631.html",
+      "team": "",
+      "time": "14小时前",
+      "time_iso": "2026-11-29T13:10:36.131967+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "a8d080a71e",
+      "category": "hot",
+      "title": "全力备战，打好2026收官战💪🏼",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-27/6b093064ed6fanative.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-11-30T03:17:19.838013+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "1e84d17b53",
+      "category": "hot",
+      "title": "记者：帕雷德斯决定不从阿根廷国家队退役，禁赛结束愿回归",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644255019.html",
+      "team": "ARG",
+      "time": "14小时前",
+      "time_iso": "2026-11-29T13:10:36.132022+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "4c81db8867",
+      "category": "hot",
+      "title": "3场3球1助攻！FIFA官方评选世少赛小组赛十佳球员：赵松源入选！",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0bac59d4116native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-11-30T03:17:19.838187+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -195,14 +195,14 @@
       "is_hot": false
     },
     {
-      "id": "bcd226cbd1",
+      "id": "188dda545d",
       "category": "hot",
-      "title": "2026中乙共360场比赛，现场观众总人数534767人次，场均1490人",
+      "title": "外媒评U17世界杯小组赛最佳阵：赵松源3球1助入选，通卡拉获评MVP",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-08/6af05ad2e8338native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0b9b1789bb1native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.821626+00:00",
+      "time_iso": "2026-11-30T03:17:19.838215+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -219,14 +219,14 @@
       "is_hot": false
     },
     {
-      "id": "a8d080a71e",
+      "id": "5de1fac968",
       "category": "hot",
-      "title": "全力备战，打好2026收官战💪🏼",
+      "title": "淘汰赛碰红星队友！万项：也算是欧洲德比了；我觉得我们不怕他们",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-27/6b093064ed6fanative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0b34f474178native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.821832+00:00",
+      "time_iso": "2026-11-30T03:17:19.838240+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -243,14 +243,14 @@
       "is_hot": false
     },
     {
-      "id": "4c81db8867",
+      "id": "760d191e88",
       "category": "hot",
-      "title": "3场3球1助攻！FIFA官方评选世少赛小组赛十佳球员：赵松源入选！",
+      "title": "U17世界杯32强：欧洲非洲均占8席，亚足联占7席&中日等4队小组第3",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0bac59d4116native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a60a796213native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822007+00:00",
+      "time_iso": "2026-11-30T03:17:19.838279+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -267,14 +267,14 @@
       "is_hot": false
     },
     {
-      "id": "188dda545d",
+      "id": "6ca2e9e73c",
       "category": "hot",
-      "title": "外媒评U17世界杯小组赛最佳阵：赵松源3球1助入选，通卡拉获评MVP",
+      "title": "国少能否突破？男足国字号此前5次出战世界大赛淘汰赛全败",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0b9b1789bb1native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b09cf8d6a0canative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822029+00:00",
+      "time_iso": "2026-11-30T03:17:19.838338+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -291,14 +291,14 @@
       "is_hot": false
     },
     {
-      "id": "5de1fac968",
+      "id": "9f534e59ad",
       "category": "hot",
-      "title": "淘汰赛碰红星队友！万项：也算是欧洲德比了；我觉得我们不怕他们",
+      "title": "U17世界杯1/16决赛完整对阵：国少vs塞尔维亚、日本vs韩国",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0b34f474178native.htm",
-      "team": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b09b68e0e707native.htm",
+      "team": "JPN",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822050+00:00",
+      "time_iso": "2026-11-30T03:17:19.838366+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -315,14 +315,14 @@
       "is_hot": false
     },
     {
-      "id": "760d191e88",
+      "id": "e493d48cd2",
       "category": "hot",
-      "title": "U17世界杯32强：欧洲非洲均占8席，亚足联占7席&中日等4队小组第3",
+      "title": "U17世界杯32强对阵出炉！国少战L组第一塞尔维亚，12月1日晚9点半",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a60a796213native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b09b6f6d7edcnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822085+00:00",
+      "time_iso": "2026-11-30T03:17:19.838389+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -339,14 +339,14 @@
       "is_hot": false
     },
     {
-      "id": "6ca2e9e73c",
+      "id": "c9510145fb",
       "category": "hot",
-      "title": "国少能否突破？男足国字号此前5次出战世界大赛淘汰赛全败",
+      "title": "永川国际女足锦标赛 中国女足 VS 泰国女足 2026年11月28日19:35",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b09cf8d6a0canative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a4ae8462aanative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822128+00:00",
+      "time_iso": "2026-11-30T03:17:19.838471+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -363,14 +363,14 @@
       "is_hot": false
     },
     {
-      "id": "9f534e59ad",
+      "id": "cf8a60e665",
       "category": "hot",
-      "title": "U17世界杯1/16决赛完整对阵：国少vs塞尔维亚、日本vs韩国",
+      "title": "遗憾！安帅：26世界杯一代巴西球星落幕，他们没能用好天赋去夺冠",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b09b68e0e707native.htm",
-      "team": "JPN",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-25/6b06f40b02c5fnative.htm",
+      "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822153+00:00",
+      "time_iso": "2026-11-30T03:17:19.839096+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -387,14 +387,14 @@
       "is_hot": false
     },
     {
-      "id": "e493d48cd2",
+      "id": "8c6b7d95db",
       "category": "hot",
-      "title": "U17世界杯32强对阵出炉！国少战L组第一塞尔维亚，12月1日晚9点半",
+      "title": "居莱尔：童年时期家境困难，父亲购买山寨FIFA圆我游戏梦",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b09b6f6d7edcnative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-30/6b0cd9724821enative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822174+00:00",
+      "time_iso": "2026-11-30T03:17:19.839211+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -411,26 +411,14 @@
       "is_hot": false
     },
     {
-      "id": "c9510145fb",
+      "id": "0505336ab3",
       "category": "hot",
-      "title": "永川国际女足锦标赛 中国女足 VS 泰国女足 2026年11月28日19:35",
+      "title": "马伦在2026年意甲联赛已经打进27球，创造罗马队史自然年进球纪录",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a4ae8462aanative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-30/6b0ce10d4691anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822248+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "cf8a60e665",
-      "category": "hot",
-      "title": "遗憾！安帅：26世界杯一代巴西球星落幕，他们没能用好天赋去夺冠",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-25/6b06f40b02c5fnative.htm",
-      "team": "BRA",
-      "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.822776+00:00",
+      "time_iso": "2026-11-30T03:17:19.839539+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -442,31 +430,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-30/6b0c74ff05355native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.823152+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "86cd84b31d",
-      "category": "hot",
-      "title": "小图拉姆2026年取得17球9助攻，刷新国米生涯自然年参与进球纪录",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0b8e319b003native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.823327+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "89380c0162",
-      "category": "hot",
-      "title": "布冯警告意大利队：最怕大家习惯了输球，把无缘世界杯当成常态",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0c2db178e21native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.823356+00:00",
+      "time_iso": "2026-11-30T03:17:19.839691+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -478,7 +442,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-27/6b08b46729298native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.823531+00:00",
+      "time_iso": "2026-11-30T03:17:19.840019+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -490,7 +454,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-02/6a6e9f82e755dnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.824092+00:00",
+      "time_iso": "2026-11-30T03:17:19.840629+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -502,7 +466,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-27/6b08ecb1c8cednative.htm",
       "team": "JPN",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.824337+00:00",
+      "time_iso": "2026-11-30T03:17:19.840876+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -514,7 +478,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-25/6b064484b8e94native.htm",
       "team": "JPN",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.824401+00:00",
+      "time_iso": "2026-11-30T03:17:19.840949+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -526,7 +490,67 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0a1be418dbcnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-11-29T21:39:06.824474+00:00",
+      "time_iso": "2026-11-30T03:17:19.841042+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "72f2ffb0b3",
+      "category": "hot",
+      "title": "赵松源读梁仕宇U17世界杯憧憬：全力以赴毫无保留，拿冠军！",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0c13ec70f05native.htm",
+      "team": "",
+      "time": "5小时前",
+      "time_iso": "2026-11-29T21:39:06.821449+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "5865f9419a",
+      "category": "hot",
+      "title": "老邝晒邝兆镭万项童年合影📷17岁的愿望？邝兆镭：世界杯进四强",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0c01aa11fbdnative.htm",
+      "team": "",
+      "time": "5小时前",
+      "time_iso": "2026-11-29T21:39:06.821558+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "bcd226cbd1",
+      "category": "hot",
+      "title": "2026中乙共360场比赛，现场观众总人数534767人次，场均1490人",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-08/6af05ad2e8338native.htm",
+      "team": "",
+      "time": "5小时前",
+      "time_iso": "2026-11-29T21:39:06.821626+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "86cd84b31d",
+      "category": "hot",
+      "title": "小图拉姆2026年取得17球9助攻，刷新国米生涯自然年参与进球纪录",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0b8e319b003native.htm",
+      "team": "",
+      "time": "5小时前",
+      "time_iso": "2026-11-29T21:39:06.823327+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "89380c0162",
+      "category": "hot",
+      "title": "布冯警告意大利队：最怕大家习惯了输球，把无缘世界杯当成常态",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0c2db178e21native.htm",
+      "team": "",
+      "time": "5小时前",
+      "time_iso": "2026-11-29T21:39:06.823356+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -537,32 +561,8 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-11-29/6b0be5547258fnative.htm",
       "team": "",
-      "time": "8小时前",
+      "time": "14小时前",
       "time_iso": "2026-11-29T13:10:31.394998+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "0ae4f9f4a9",
-      "category": "hot",
-      "title": "早报：国少淘汰赛战塞尔维亚，切尔西联赛三连败",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b099ffeed7eenative.htm",
-      "team": "",
-      "time": "18小时前",
-      "time_iso": "2026-11-29T02:56:04.057297+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "1f6db3bec1",
-      "category": "hot",
-      "title": "记者：日本、匈牙利、塞尔维亚等五国支持田嶋幸三竞选FIFA主席",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-28/6b0aeaff99f65native.htm",
-      "team": "JPN",
-      "time": "18小时前",
-      "time_iso": "2026-11-29T02:56:04.057615+00:00",
       "source": "直播吧",
       "is_hot": false
     }
