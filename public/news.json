@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T20:17:16.306411+00:00",
-  "count": 39,
+  "updated_at": "2026-12-06T03:07:37.978384+00:00",
+  "count": 40,
   "articles": [
     {
       "id": "9f7eb2a1ba",
@@ -10,19 +10,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cf8ac1316native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.723616+00:00",
+      "time_iso": "2026-12-06T03:07:35.953079+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "646076b63c",
+      "id": "f82ee7496c",
       "category": "hot",
-      "title": "U17世界杯八强分布：欧洲3队，南美、非洲各2队，亚洲仅日本",
+      "title": "U17世界杯1/4决赛对阵：西班牙vs阿根廷，巴西vs意大利",
       "summary": "",
-      "url": "https://bbs.hupu.com/644423430.html",
-      "team": "JPN",
+      "url": "https://bbs.hupu.com/644422582.html",
+      "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:16.305708+00:00",
+      "time_iso": "2026-12-06T03:07:37.977940+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -34,19 +34,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.723650+00:00",
+      "time_iso": "2026-12-06T03:07:35.953095+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "f82ee7496c",
+      "id": "40fe8dbe6e",
       "category": "hot",
-      "title": "U17世界杯1/4决赛对阵：西班牙vs阿根廷，巴西vs意大利",
+      "title": "U17世界杯1/8决赛综述：法国1-0塞尔维亚，日本2-1哥伦比亚",
       "summary": "",
-      "url": "https://bbs.hupu.com/644422582.html",
-      "team": "ARG",
-      "time": "9小时前",
-      "time_iso": "2026-12-05T10:28:48.472741+00:00",
+      "url": "https://bbs.hupu.com/644422559.html",
+      "team": "COL",
+      "time": "1分钟前",
+      "time_iso": "2026-12-06T03:07:37.978007+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -58,19 +58,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f0e54e2ae0native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.723877+00:00",
+      "time_iso": "2026-12-06T03:07:35.953209+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "40fe8dbe6e",
+      "id": "ff8c77c4c3",
       "category": "hot",
-      "title": "U17世界杯1/8决赛综述：法国1-0塞尔维亚，日本2-1哥伦比亚",
+      "title": "西班牙足协主席：2030年世界杯决赛在西班牙举行不可谈判",
       "summary": "",
-      "url": "https://bbs.hupu.com/644422559.html",
-      "team": "COL",
-      "time": "9小时前",
-      "time_iso": "2026-12-05T10:28:48.472813+00:00",
+      "url": "https://bbs.hupu.com/644421991.html",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-06T03:07:37.978039+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -82,19 +82,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-01/6b0defc1a3473native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.723910+00:00",
+      "time_iso": "2026-12-06T03:07:35.953228+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "ff8c77c4c3",
+      "id": "06688da084",
       "category": "hot",
-      "title": "西班牙足协主席：2030年世界杯决赛在西班牙举行不可谈判",
+      "title": "泰晤士报：特朗普预计能保留FIFA和平奖奖杯，后续不再颁发",
       "summary": "",
-      "url": "https://bbs.hupu.com/644421991.html",
-      "team": "ESP",
-      "time": "9小时前",
-      "time_iso": "2026-12-05T10:28:48.472860+00:00",
+      "url": "https://bbs.hupu.com/644421267.html",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-06T03:07:37.978067+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -106,7 +106,31 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b103127abea4native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.725056+00:00",
+      "time_iso": "2026-12-06T03:07:35.953951+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "646076b63c",
+      "category": "hot",
+      "title": "U17世界杯八强分布：欧洲3队，南美、非洲各2队，亚洲仅日本",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644423430.html",
+      "team": "JPN",
+      "time": "6小时前",
+      "time_iso": "2026-12-05T20:17:16.305708+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "eecec9d0c7",
+      "category": "hot",
+      "title": "世界杯夺冠第一个抱梅西！帕雷德斯：感觉很独特，简直像做梦一样",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f9620821c4native.htm",
+      "team": "ARG",
+      "time": "1分钟前",
+      "time_iso": "2026-12-06T03:07:35.953973+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -123,14 +147,14 @@
       "is_hot": false
     },
     {
-      "id": "eecec9d0c7",
+      "id": "c73169e424",
       "category": "hot",
-      "title": "世界杯夺冠第一个抱梅西！帕雷德斯：感觉很独特，简直像做梦一样",
+      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f9620821c4native.htm",
-      "team": "ARG",
+      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
+      "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.725097+00:00",
+      "time_iso": "2026-12-06T03:07:35.954298+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -147,14 +171,14 @@
       "is_hot": false
     },
     {
-      "id": "c73169e424",
+      "id": "1b371da5ad",
       "category": "hot",
-      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
+      "title": "格雷米奥主帅：内马尔表现出色该重返巴西国家队，他现在踢得太棒",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
-      "team": "ESP",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-04/6b12de99370benative.htm",
+      "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.725630+00:00",
+      "time_iso": "2026-12-06T03:07:35.954655+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -171,14 +195,14 @@
       "is_hot": false
     },
     {
-      "id": "1b371da5ad",
+      "id": "64841ca42e",
       "category": "hot",
-      "title": "格雷米奥主帅：内马尔表现出色该重返巴西国家队，他现在踢得太棒",
+      "title": "法国U17补时绝杀塞尔维亚晋级八强，将交手日本和哥伦比亚间胜者",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-04/6b12de99370benative.htm",
-      "team": "BRA",
-      "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.726223+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b12f27aa2930native.htm",
+      "team": "COL",
+      "time": "1天前",
+      "time_iso": "2026-12-05T00:49:54.956104+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -195,14 +219,14 @@
       "is_hot": false
     },
     {
-      "id": "64841ca42e",
+      "id": "cb9560697b",
       "category": "hot",
-      "title": "法国U17补时绝杀塞尔维亚晋级八强，将交手日本和哥伦比亚间胜者",
+      "title": "格雷米奥主帅：希望内马尔能重返国家队，整个巴西都喜爱他",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b12f27aa2930native.htm",
-      "team": "COL",
-      "time": "19小时前",
-      "time_iso": "2026-12-05T00:49:54.956104+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-24/6b05091544f06native.htm",
+      "team": "BRA",
+      "time": "2天前",
+      "time_iso": "2026-12-03T06:55:07.346929+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -219,16 +243,16 @@
       "is_hot": false
     },
     {
-      "id": "cb9560697b",
+      "id": "9a54b38685",
       "category": "hot",
-      "title": "格雷米奥主帅：希望内马尔能重返国家队，整个巴西都喜爱他",
+      "title": "北青独家：FIFA主席因凡蒂诺将现场观战足协杯决赛",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-24/6b05091544f06native.htm",
-      "team": "BRA",
-      "time": "2天前",
-      "time_iso": "2026-12-03T06:55:07.346929+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-06/6b14ce926e0c3native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-06T03:07:35.952017+00:00",
       "source": "直播吧",
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "95483b2d25",
@@ -238,7 +262,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0feb4c1da23native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.722131+00:00",
+      "time_iso": "2026-12-06T03:07:35.952228+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -250,7 +274,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0ff2c3c1694native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.722458+00:00",
+      "time_iso": "2026-12-06T03:07:35.952407+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -262,7 +286,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-04/6b12a2649ab50native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.722569+00:00",
+      "time_iso": "2026-12-06T03:07:35.952470+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -274,7 +298,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-04/6b128b5ca18adnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.722656+00:00",
+      "time_iso": "2026-12-06T03:07:35.952531+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -286,7 +310,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-03/6b11153a74a02native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.722738+00:00",
+      "time_iso": "2026-12-06T03:07:35.952581+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -298,7 +322,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-03/6b11205d2d935native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.722843+00:00",
+      "time_iso": "2026-12-06T03:07:35.952647+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -310,31 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0fbef87f881native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.722879+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "8350f2eb1a",
-      "category": "hot",
-      "title": "英超晒名人堂海报：2026年新人索尔·坎贝尔、法布雷加斯进入海报",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-04/6b129405c93denative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.723499+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "7044739ba8",
-      "category": "hot",
-      "title": "西媒：佩德里高兴巴萨就能赢球，但在西班牙国家队并非如此",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13af81e2f9dnative.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.724183+00:00",
+      "time_iso": "2026-12-06T03:07:35.952670+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-02/6a6e9f82e755dnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.725679+00:00",
+      "time_iso": "2026-12-06T03:07:35.954327+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13098614060native.htm",
       "team": "COL",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.725954+00:00",
+      "time_iso": "2026-12-06T03:07:35.954494+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13043d6be84native.htm",
       "team": "JPN",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.725988+00:00",
+      "time_iso": "2026-12-06T03:07:35.954515+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +382,31 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-24/6b051cff8f8aanative.htm",
       "team": "KOR",
       "time": "1分钟前",
-      "time_iso": "2026-12-05T20:17:14.726141+00:00",
+      "time_iso": "2026-12-06T03:07:35.954605+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "8350f2eb1a",
+      "category": "hot",
+      "title": "英超晒名人堂海报：2026年新人索尔·坎贝尔、法布雷加斯进入海报",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-04/6b129405c93denative.htm",
+      "team": "",
+      "time": "6小时前",
+      "time_iso": "2026-12-05T20:17:14.723499+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "7044739ba8",
+      "category": "hot",
+      "title": "西媒：佩德里高兴巴萨就能赢球，但在西班牙国家队并非如此",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13af81e2f9dnative.htm",
+      "team": "ESP",
+      "time": "6小时前",
+      "time_iso": "2026-12-05T20:17:14.724183+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -393,7 +417,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b138326b7b55native.htm",
       "team": "ENG",
-      "time": "9小时前",
+      "time": "16小时前",
       "time_iso": "2026-12-05T10:28:46.730132+00:00",
       "source": "直播吧",
       "is_hot": false
@@ -405,7 +429,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f96d8045e6native.htm",
       "team": "",
-      "time": "19小时前",
+      "time": "1天前",
       "time_iso": "2026-12-05T00:49:54.954058+00:00",
       "source": "直播吧",
       "is_hot": false
@@ -417,7 +441,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-11-30/6b0d58bb3f8efnative.htm",
       "team": "",
-      "time": "19小时前",
+      "time": "1天前",
       "time_iso": "2026-12-05T00:49:54.954195+00:00",
       "source": "直播吧",
       "is_hot": false
@@ -429,7 +453,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-11-25/6b06f40b02c5fnative.htm",
       "team": "BRA",
-      "time": "19小时前",
+      "time": "1天前",
       "time_iso": "2026-12-05T00:49:54.954834+00:00",
       "source": "直播吧",
       "is_hot": false
@@ -441,7 +465,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-11-27/6b08ecb1c8cednative.htm",
       "team": "JPN",
-      "time": "19小时前",
+      "time": "1天前",
       "time_iso": "2026-12-05T00:49:54.956324+00:00",
       "source": "直播吧",
       "is_hot": false
@@ -455,18 +479,6 @@
       "team": "",
       "time": "1天前",
       "time_iso": "2026-12-04T16:50:28.483370+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "d63f1a86f4",
-      "category": "hot",
-      "title": "态度强硬！西足协主席：世界杯决赛在西班牙办，这事没有商量余地",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-04/6b12ccafb7248native.htm",
-      "team": "ESP",
-      "time": "1天前",
-      "time_iso": "2026-12-04T16:50:28.483630+00:00",
       "source": "直播吧",
       "is_hot": false
     }
