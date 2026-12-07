@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-07T03:14:55.542319+00:00",
+  "updated_at": "2026-12-07T14:59:05.568638+00:00",
   "count": 42,
   "articles": [
+    {
+      "id": "6219cb94ff",
+      "category": "hot",
+      "title": "环足奖2026最佳球员14人候选：梅西凯恩入围，维尼修斯、拉菲落选",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b1669bfb6567native.htm",
+      "team": "BRA",
+      "time": "1分钟前",
+      "time_iso": "2026-12-07T14:59:02.863711+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "743017ffde",
+      "category": "hot",
+      "title": "2027女足世界杯分档：中国女足第三档，巴西日本等队第一档",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644484403.html",
+      "team": "BRA",
+      "time": "1分钟前",
+      "time_iso": "2026-12-07T14:59:05.568183+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
     {
       "id": "9f7eb2a1ba",
       "category": "hot",
@@ -10,7 +34,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cf8ac1316native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344730+00:00",
+      "time_iso": "2026-12-07T14:59:02.863754+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,7 +45,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644405263.html",
       "team": "CRO",
-      "time": "5小时前",
+      "time": "17小时前",
       "time_iso": "2026-12-06T21:44:15.575981+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -34,7 +58,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344744+00:00",
+      "time_iso": "2026-12-07T14:59:02.863768+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,7 +69,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644398681.html",
       "team": "GER",
-      "time": "14小时前",
+      "time": "1天前",
       "time_iso": "2026-12-06T13:10:35.347214+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -58,7 +82,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f0e54e2ae0native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344792+00:00",
+      "time_iso": "2026-12-07T14:59:02.863815+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -82,7 +106,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-01/6b0defc1a3473native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344810+00:00",
+      "time_iso": "2026-12-07T14:59:02.863833+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -106,7 +130,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b16169f5af80native.htm",
       "team": "KOR",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.345450+00:00",
+      "time_iso": "2026-12-07T14:59:02.864362+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -123,14 +147,14 @@
       "is_hot": false
     },
     {
-      "id": "09fc924536",
+      "id": "cb98d07915",
       "category": "hot",
-      "title": "德转统计：2026年被搜索最多球员仍是C罗和梅西 球队前三皇萨仁",
+      "title": "环足奖2026最佳中东球员最终候选：C罗、菲利克斯、布努在列",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b103127abea4native.htm",
-      "team": "ARG",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b1673e5383b4native.htm",
+      "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.345550+00:00",
+      "time_iso": "2026-12-07T14:59:02.864420+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -154,7 +178,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.345860+00:00",
+      "time_iso": "2026-12-07T14:59:02.864758+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -178,7 +202,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-04/6b12de99370benative.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.346261+00:00",
+      "time_iso": "2026-12-07T14:59:02.865108+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -195,14 +219,14 @@
       "is_hot": false
     },
     {
-      "id": "eecec9d0c7",
+      "id": "09fc924536",
       "category": "hot",
-      "title": "世界杯夺冠第一个抱梅西！帕雷德斯：感觉很独特，简直像做梦一样",
+      "title": "德转统计：2026年被搜索最多球员仍是C罗和梅西 球队前三皇萨仁",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f9620821c4native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b103127abea4native.htm",
       "team": "ARG",
-      "time": "14小时前",
-      "time_iso": "2026-12-06T13:10:33.040573+00:00",
+      "time": "11小时前",
+      "time_iso": "2026-12-07T03:14:53.345550+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -219,14 +243,14 @@
       "is_hot": false
     },
     {
-      "id": "64841ca42e",
+      "id": "eecec9d0c7",
       "category": "hot",
-      "title": "法国U17补时绝杀塞尔维亚晋级八强，将交手日本和哥伦比亚间胜者",
+      "title": "世界杯夺冠第一个抱梅西！帕雷德斯：感觉很独特，简直像做梦一样",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b12f27aa2930native.htm",
-      "team": "COL",
-      "time": "2天前",
-      "time_iso": "2026-12-05T00:49:54.956104+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f9620821c4native.htm",
+      "team": "ARG",
+      "time": "1天前",
+      "time_iso": "2026-12-06T13:10:33.040573+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -243,16 +267,16 @@
       "is_hot": false
     },
     {
-      "id": "5e17c2cf25",
+      "id": "64841ca42e",
       "category": "hot",
-      "title": "马德兴：U20亚洲杯12月8日在杭州抽签，国青冲击世青难度陡增",
+      "title": "法国U17补时绝杀塞尔维亚晋级八强，将交手日本和哥伦比亚间胜者",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b160a2b35956native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.343667+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b12f27aa2930native.htm",
+      "team": "COL",
+      "time": "2天前",
+      "time_iso": "2026-12-05T00:49:54.956104+00:00",
       "source": "直播吧",
-      "is_hot": false
+      "is_hot": true
     },
     {
       "id": "5388f62de5",
@@ -267,6 +291,54 @@
       "is_hot": false
     },
     {
+      "id": "9503488ed4",
+      "category": "hot",
+      "title": "阿斯报:包括6家豪门在内的上百位球探现身U17世界杯考察未来之星",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b16924b6f3b7native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-07T14:59:02.862664+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "896bf2c274",
+      "category": "hot",
+      "title": "FIFA女足年终亚足联排名：日朝澳列前三，中国女足力压韩国列第4",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b1687d6e621dnative.htm",
+      "team": "KOR",
+      "time": "1分钟前",
+      "time_iso": "2026-12-07T14:59:02.862740+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "05a1920179",
+      "category": "hot",
+      "title": "FIFA女足年终排名前20：西英德美日法列前六 中国女足列第19位",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b1686230e199native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-07T14:59:02.862767+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "d32ab8dd10",
+      "category": "hot",
+      "title": "2027女足世界杯分档出炉！中国女足3档，西班牙日本1档，荷兰2档",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b1669788ff19native.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-07T14:59:02.862784+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
       "id": "017cb71dc2",
       "category": "hot",
       "title": "2026中国足球三冠出炉：海港夺足协杯，英博问鼎中超，国安超级杯",
@@ -274,20 +346,8 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-06/6b154f2d1b35anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.343774+00:00",
+      "time_iso": "2026-12-07T14:59:02.862844+00:00",
       "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "d87f08f470",
-      "category": "hot",
-      "title": "U17世界杯：中国2-4塞尔维亚无缘16强，万项世界波",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644353906.html",
-      "team": "",
-      "time": "2天前",
-      "time_iso": "2026-12-04T06:49:09.100315+00:00",
-      "source": "虎扑",
       "is_hot": false
     },
     {
@@ -298,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0feb4c1da23native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.343823+00:00",
+      "time_iso": "2026-12-07T14:59:02.862887+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -310,19 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0ff2c3c1694native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.343975+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "e4a916ddc8",
-      "category": "hot",
-      "title": "海港队5-1战胜云南玉昆队，夺得2026中国足协杯的冠军",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-06/6b15631fc99f7native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344043+00:00",
+      "time_iso": "2026-12-07T14:59:02.863035+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -334,19 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-04/6b128b5ca18adnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344091+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "9c1c6e588c",
-      "category": "hot",
-      "title": "中东报：亚洲拟保留8个世界杯直通名额 提议洲际附加赛从6增至7队",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-03/6b11153a74a02native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344135+00:00",
+      "time_iso": "2026-12-07T14:59:02.863140+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-06/6b15536b4ba4cnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344154+00:00",
+      "time_iso": "2026-12-07T14:59:02.863182+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +406,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-06/6b14f1a3b64f2native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344170+00:00",
+      "time_iso": "2026-12-07T14:59:02.863197+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,31 +418,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-03/6b11205d2d935native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344222+00:00",
+      "time_iso": "2026-12-07T14:59:02.863247+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "5f5a303625",
+      "id": "86cdc5a9d6",
       "category": "hot",
-      "title": "ESPN：巴西女足世界杯首轮售票火爆，3.5小时售出45万张",
+      "title": "记者：英格兰若胜挪威，曼联、埃弗顿将承办欧国联半决赛、决赛",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0fbef87f881native.htm",
-      "team": "BRA",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b16bf2fd4c94native.htm",
+      "team": "ENG",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344242+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "1c2c9d2f60",
-      "category": "hot",
-      "title": "图赫尔谈欧预赛分组抽签：我们希望击败挪威，分到E组",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b1612e65e44cnative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344300+00:00",
+      "time_iso": "2026-12-07T14:59:02.863285+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,31 +442,43 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b15fb8d86389native.htm",
       "team": "ENG",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344354+00:00",
+      "time_iso": "2026-12-07T14:59:02.863417+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "1447766a20",
+      "id": "53d15f7175",
       "category": "hot",
-      "title": "齐达内：今夏世界杯存在不公而国际足联需要改变，我祝迪亚洛好运",
+      "title": "1-1战平热刺，阿森纳达成2026年百球里程碑",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b160abbd500dnative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b16753eba13fnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344608+00:00",
+      "time_iso": "2026-12-07T14:59:02.863492+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "48cf2adccd",
+      "id": "b97d3ff9a4",
       "category": "hot",
-      "title": "29队锁定2027巴西女足世界杯参赛资格：亚足联共6队，含中国女足",
+      "title": "巴黎圣日耳曼入围2026环球足球奖多项提名，登贝莱领衔",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-06/6b15417737f8cnative.htm",
-      "team": "BRA",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b16897c5b247native.htm",
+      "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.344656+00:00",
+      "time_iso": "2026-12-07T14:59:02.863654+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "b1283b96ec",
+      "category": "hot",
+      "title": "环足奖2026最佳经纪人最终候选：豪尔赫·门德斯等4人在列",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b16799a50a28native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-07T14:59:02.863675+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -454,55 +490,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-06/6b1575feee99cnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.345225+00:00",
+      "time_iso": "2026-12-07T14:59:02.864183+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "d618416a2b",
+      "id": "606f9ebfb3",
       "category": "hot",
-      "title": "穆勒谈晋级美职联四强：球场氛围太火爆了，这里的人们热爱足球",
+      "title": "值得！凯恩入选2026年BBC年度体育人物候选名单",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b161f62818canative.htm",
-      "team": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b166ff344ce4native.htm",
+      "team": "ENG",
       "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.345290+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "6129151a8d",
-      "category": "hot",
-      "title": "进四强！37岁穆勒双响+失点，白浪4-2圣何塞地震，晋级美职联西决",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b161007be052native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.345311+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "320acb2373",
-      "category": "hot",
-      "title": "记者：若拜仁要踢欧冠淘汰赛附加赛，冬窗补强锋线概率将大幅提升",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-07/6b15c0db12122native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.345340+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "c62cf48fd6",
-      "category": "hot",
-      "title": "成人女星：某尤文图斯球员和世界杯某教练曾私信追求我",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-08-02/6a6e9f82e755dnative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-07T03:14:53.345886+00:00",
+      "time_iso": "2026-12-07T14:59:02.864275+00:00",
       "source": "直播吧",
       "is_hot": false
     }
