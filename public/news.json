@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:19:40.422384+00:00",
+  "updated_at": "2026-12-13T23:40:32.072297+00:00",
   "count": 40,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cf8ac1316native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.407154+00:00",
+      "time_iso": "2026-12-13T23:40:29.681096+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,7 +21,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644581772.html",
       "team": "POR",
-      "time": "15小时前",
+      "time": "1天前",
       "time_iso": "2026-12-12T14:35:44.039314+00:00",
       "source": "虎扑",
       "is_hot": true
@@ -34,19 +34,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.407171+00:00",
+      "time_iso": "2026-12-13T23:40:29.681142+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "44a3a0aa29",
+      "id": "e63ca5ada9",
       "category": "hot",
-      "title": "U17世界杯决赛对阵出炉：12月14日凌晨西班牙对决意大利",
+      "title": "ESPN解说罗马德比时暗讽：VAR追溯那么远只有世界杯的阿根廷",
       "summary": "",
-      "url": "https://bbs.hupu.com/644547529.html",
-      "team": "ESP",
+      "url": "https://bbs.hupu.com/644624208.html",
+      "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:40.421699+00:00",
+      "time_iso": "2026-12-13T23:40:32.071836+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -58,19 +58,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f0e54e2ae0native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.407225+00:00",
+      "time_iso": "2026-12-13T23:40:29.681219+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "e2177a8447",
+      "id": "44a3a0aa29",
       "category": "hot",
-      "title": "意大利3-0法国晋级U17世界杯决赛，兰迪梅开二度",
+      "title": "U17世界杯决赛对阵出炉：12月14日凌晨西班牙对决意大利",
       "summary": "",
-      "url": "https://bbs.hupu.com/644547524.html",
-      "team": "FRA",
-      "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:40.421778+00:00",
+      "url": "https://bbs.hupu.com/644547529.html",
+      "team": "ESP",
+      "time": "17小时前",
+      "time_iso": "2026-12-13T06:19:40.421699+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -82,19 +82,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-01/6b0defc1a3473native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.407245+00:00",
+      "time_iso": "2026-12-13T23:40:29.681247+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "cbad21f28c",
+      "id": "e2177a8447",
       "category": "hot",
-      "title": "2018世界杯冠军队长！官方：39岁法国传奇门将洛里宣布退役",
+      "title": "意大利3-0法国晋级U17世界杯决赛，兰迪梅开二度",
       "summary": "",
-      "url": "https://bbs.hupu.com/644573880.html",
+      "url": "https://bbs.hupu.com/644547524.html",
       "team": "FRA",
-      "time": "15小时前",
-      "time_iso": "2026-12-12T14:35:44.039472+00:00",
+      "time": "17小时前",
+      "time_iso": "2026-12-13T06:19:40.421778+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -106,19 +106,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfdc3b5b50native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.407634+00:00",
+      "time_iso": "2026-12-13T23:40:29.682227+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "29843c3e72",
+      "id": "cbad21f28c",
       "category": "hot",
-      "title": "官方：亚冠二级联赛淘汰赛抽签仪式将于12月17日15点进行",
+      "title": "2018世界杯冠军队长！官方：39岁法国传奇门将洛里宣布退役",
       "summary": "",
-      "url": "https://bbs.hupu.com/644564179.html",
-      "team": "",
+      "url": "https://bbs.hupu.com/644573880.html",
+      "team": "FRA",
       "time": "1天前",
-      "time_iso": "2026-12-11T23:12:48.730122+00:00",
+      "time_iso": "2026-12-12T14:35:44.039472+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -130,19 +130,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cd1dfc6825native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.407983+00:00",
+      "time_iso": "2026-12-13T23:40:29.682366+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "8f59e45e57",
+      "id": "29843c3e72",
       "category": "hot",
-      "title": "加维谈世界杯与帕雷德斯冲突：他失去理智，可能因为输不起",
+      "title": "官方：亚冠二级联赛淘汰赛抽签仪式将于12月17日15点进行",
       "summary": "",
-      "url": "https://bbs.hupu.com/644563278.html",
+      "url": "https://bbs.hupu.com/644564179.html",
       "team": "",
-      "time": "1天前",
-      "time_iso": "2026-12-11T23:12:48.730190+00:00",
+      "time": "2天前",
+      "time_iso": "2026-12-11T23:12:48.730122+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -154,7 +154,31 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1ca85269845native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.408008+00:00",
+      "time_iso": "2026-12-13T23:40:29.682402+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "8f59e45e57",
+      "category": "hot",
+      "title": "加维谈世界杯与帕雷德斯冲突：他失去理智，可能因为输不起",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644563278.html",
+      "team": "",
+      "time": "2天前",
+      "time_iso": "2026-12-11T23:12:48.730190+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "4412e2800f",
+      "category": "hot",
+      "title": "亚马尔：有点不对劲，梅西才夺1次世界杯，我已拿欧洲杯+世界杯",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1c14b8262efnative.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-13T23:40:29.682432+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -171,14 +195,14 @@
       "is_hot": false
     },
     {
-      "id": "4412e2800f",
+      "id": "b16d10b05a",
       "category": "hot",
-      "title": "亚马尔：有点不对劲，梅西才夺1次世界杯，我已拿欧洲杯+世界杯",
+      "title": "直面梅西！亚马尔谈世界杯决赛：历史最佳在场，阿根廷最具观赏性",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1c14b8262efnative.htm",
-      "team": "ESP",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1c0f29c2d2dnative.htm",
+      "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.408025+00:00",
+      "time_iso": "2026-12-13T23:40:29.682456+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -195,14 +219,14 @@
       "is_hot": false
     },
     {
-      "id": "b16d10b05a",
+      "id": "114d3dd8e0",
       "category": "hot",
-      "title": "直面梅西！亚马尔谈世界杯决赛：历史最佳在场，阿根廷最具观赏性",
+      "title": "谷歌发布2026年日本热搜运动员：中村敬斗第一，哈兰德、梅西上榜",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1c0f29c2d2dnative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b1a314b362adnative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.408044+00:00",
+      "time_iso": "2026-12-13T23:40:29.682574+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -219,30 +243,6 @@
       "is_hot": false
     },
     {
-      "id": "114d3dd8e0",
-      "category": "hot",
-      "title": "谷歌发布2026年日本热搜运动员：中村敬斗第一，哈兰德、梅西上榜",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b1a314b362adnative.htm",
-      "team": "ARG",
-      "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.408118+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "fe7cada84e",
-      "category": "hot",
-      "title": "德足协高层：穆西亚拉世界杯期间曾发病；拜仁高层不负责任",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644486835.html",
-      "team": "GER",
-      "time": "2天前",
-      "time_iso": "2026-12-10T10:16:54.585962+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
       "id": "a513bcc4d6",
       "category": "hot",
       "title": "帕雷德斯：父亲出事后梅西在世界杯期间非常痛苦，我为他感到骄傲",
@@ -250,7 +250,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b19e46f368c7native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.408152+00:00",
+      "time_iso": "2026-12-13T23:40:29.682622+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -262,7 +262,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b19de37b8b21native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.408169+00:00",
+      "time_iso": "2026-12-13T23:40:29.682648+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -274,7 +274,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b19101b9eeacnative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.408194+00:00",
+      "time_iso": "2026-12-13T23:40:29.682684+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -286,7 +286,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.408429+00:00",
+      "time_iso": "2026-12-13T23:40:29.683082+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -297,7 +297,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2a8a7cc9dnative.htm",
       "team": "ESP",
-      "time": "15小时前",
+      "time": "1天前",
       "time_iso": "2026-12-12T14:35:39.876785+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -309,7 +309,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d19e342c63native.htm",
       "team": "",
-      "time": "15小时前",
+      "time": "1天前",
       "time_iso": "2026-12-12T14:35:39.876844+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -321,7 +321,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cf424130a7native.htm",
       "team": "",
-      "time": "15小时前",
+      "time": "1天前",
       "time_iso": "2026-12-12T14:35:39.877525+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -333,7 +333,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1c0b42a6a10native.htm",
       "team": "POR",
-      "time": "15小时前",
+      "time": "1天前",
       "time_iso": "2026-12-12T14:35:39.877663+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -345,7 +345,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b19ec9925373native.htm",
       "team": "POR",
-      "time": "15小时前",
+      "time": "1天前",
       "time_iso": "2026-12-12T14:35:39.877722+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -357,7 +357,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c7858d1851native.htm",
       "team": "ESP",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-11T23:12:46.622257+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -387,16 +387,28 @@
       "is_hot": true
     },
     {
-      "id": "e0d9a7f44a",
+      "id": "1ef5edee64",
       "category": "hot",
-      "title": "季后赛一轮游！梅西：这种赛制稍有闪失就出局，我更习惯小组赛制",
+      "title": "U17国足世界杯4个对手最终战绩：西班牙亚军，摩洛哥塞尔维亚16强",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-08/6b1777bd10c68native.htm",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-10T10:16:52.967004+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ed1d848c89native.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-13T23:40:29.679052+00:00",
       "source": "直播吧",
-      "is_hot": true
+      "is_hot": false
+    },
+    {
+      "id": "7e26b0cc1e",
+      "category": "hot",
+      "title": "FIFA专家：中国U17纪律严明踢得很不错，有所欠缺是最后阶段决策",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e4fca9ac4bnative.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-13T23:40:29.679211+00:00",
+      "source": "直播吧",
+      "is_hot": false
     },
     {
       "id": "739c2e0958",
@@ -406,7 +418,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e380e41335native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.405845+00:00",
+      "time_iso": "2026-12-13T23:40:29.679255+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,7 +430,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.405933+00:00",
+      "time_iso": "2026-12-13T23:40:29.679284+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -430,7 +442,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e1198213d5native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.405998+00:00",
+      "time_iso": "2026-12-13T23:40:29.679349+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -442,7 +454,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e105d568a4native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.406024+00:00",
+      "time_iso": "2026-12-13T23:40:29.679392+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -454,7 +466,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-06/6b154f2d1b35anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.406288+00:00",
+      "time_iso": "2026-12-13T23:40:29.679690+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -466,19 +478,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfeac91823native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.406325+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "4a3062bac7",
-      "category": "hot",
-      "title": "黄金时间！U20亚洲杯国足小组赛均晚上7点半开球，首战3月24日",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-08/6b181cb54e841native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-13T06:19:38.406444+00:00",
+      "time_iso": "2026-12-13T23:40:29.679739+00:00",
       "source": "直播吧",
       "is_hot": false
     }
