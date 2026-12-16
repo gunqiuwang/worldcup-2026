@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T05:50:23.263183+00:00",
-  "count": 37,
+  "updated_at": "2026-12-16T16:59:41.859108+00:00",
+  "count": 35,
   "articles": [
     {
       "id": "9f7eb2a1ba",
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cf8ac1316native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.324705+00:00",
+      "time_iso": "2026-12-16T16:59:39.810604+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,7 +21,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644626611.html",
       "team": "ESP",
-      "time": "18小时前",
+      "time": "1天前",
       "time_iso": "2026-12-15T11:18:06.266970+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -34,7 +34,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.324720+00:00",
+      "time_iso": "2026-12-16T16:59:39.810630+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,7 +45,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644626603.html",
       "team": "",
-      "time": "18小时前",
+      "time": "1天前",
       "time_iso": "2026-12-15T11:18:06.267043+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -58,7 +58,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21565bb62f8native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.325341+00:00",
+      "time_iso": "2026-12-16T16:59:39.811720+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -69,7 +69,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644624208.html",
       "team": "ARG",
-      "time": "18小时前",
+      "time": "1天前",
       "time_iso": "2026-12-15T11:18:06.267190+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -82,7 +82,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.325687+00:00",
+      "time_iso": "2026-12-16T16:59:39.812323+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -93,7 +93,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644626820.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-14T13:45:23.114564+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -105,7 +105,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b211c02878e3native.htm",
       "team": "ESP",
-      "time": "18小时前",
+      "time": "1天前",
       "time_iso": "2026-12-15T11:18:02.948235+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -117,7 +117,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644611255.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-14T13:45:23.114776+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -129,22 +129,10 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfdc3b5b50native.htm",
       "team": "ARG",
-      "time": "18小时前",
+      "time": "1天前",
       "time_iso": "2026-12-15T11:18:02.948822+00:00",
       "source": "直播吧",
       "is_hot": true
-    },
-    {
-      "id": "44a3a0aa29",
-      "category": "hot",
-      "title": "U17世界杯决赛对阵出炉：12月14日凌晨西班牙对决意大利",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644547529.html",
-      "team": "ESP",
-      "time": "2天前",
-      "time_iso": "2026-12-13T06:19:40.421699+00:00",
-      "source": "虎扑",
-      "is_hot": false
     },
     {
       "id": "114d3dd8e0",
@@ -153,22 +141,10 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b1a314b362adnative.htm",
       "team": "ARG",
-      "time": "18小时前",
+      "time": "1天前",
       "time_iso": "2026-12-15T11:18:02.948934+00:00",
       "source": "直播吧",
       "is_hot": true
-    },
-    {
-      "id": "e2177a8447",
-      "category": "hot",
-      "title": "意大利3-0法国晋级U17世界杯决赛，兰迪梅开二度",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644547524.html",
-      "team": "FRA",
-      "time": "2天前",
-      "time_iso": "2026-12-13T06:19:40.421778+00:00",
-      "source": "虎扑",
-      "is_hot": false
     },
     {
       "id": "79ee90d753",
@@ -177,7 +153,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-02/6b0f0e54e2ae0native.htm",
       "team": "BRA",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-14T13:45:21.065418+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -189,7 +165,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cd1dfc6825native.htm",
       "team": "ARG",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-14T13:45:21.066533+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -201,7 +177,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1ca85269845native.htm",
       "team": "ARG",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-14T13:45:21.066573+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -279,38 +255,50 @@
       "is_hot": true
     },
     {
-      "id": "93afcc3140",
+      "id": "0d4d66891f",
       "category": "hot",
-      "title": "亚冠二16强抽签明天15点进行，申花潜在对手万隆、狮城水手、江原",
+      "title": "中国足协也有份！FIFA官方：将投入64亿美元，每个足协可获2500万",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b221228e8538native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22acd8221a0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323405+00:00",
+      "time_iso": "2026-12-16T16:59:39.808461+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "6637eb5fde",
+      "id": "b6b85dbfd4",
       "category": "hot",
-      "title": "东体总结申花2026赛季：吃够了伤兵满营的苦",
+      "title": "距离世界杯有多远？2030世界杯亚洲仍8.5个名额，国足亚足联第15",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b220c4087df5native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22ab1d309c2native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323490+00:00",
+      "time_iso": "2026-12-16T16:59:39.808552+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "1191f920c1",
+      "id": "e1ef9908ea",
       "category": "hot",
-      "title": "官方：中国青少年足球联赛荣获2026年亚足联年度青少年联赛奖",
+      "title": "官方：2030年世界杯亚足联获8.5个名额，6个东道主确定直通决赛圈",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b21f8583f027native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22a91ff04d0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323552+00:00",
+      "time_iso": "2026-12-16T16:59:39.808591+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "d5dfa64a0c",
+      "category": "hot",
+      "title": "【冠耀申城】上海海港足球俱乐部召开2026赛季总结会",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b226a7a5cb69native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T16:59:39.808673+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -322,19 +310,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21226387106native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323574+00:00",
+      "time_iso": "2026-12-16T16:59:39.808774+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "e0b13eca70",
+      "id": "bcd226cbd1",
       "category": "hot",
-      "title": "D组头名！泰山名宿殷铁生率山东U16男足晋级三大球运动会八强",
+      "title": "2026中乙共360场比赛，现场观众总人数534767人次，场均1490人",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e105d568a4native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-11-08/6af05ad2e8338native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323672+00:00",
+      "time_iso": "2026-12-16T16:59:39.808987+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfeac91823native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323815+00:00",
+      "time_iso": "2026-12-16T16:59:39.809211+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b209f99f1376native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323871+00:00",
+      "time_iso": "2026-12-16T16:59:39.809273+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b209d8aa2435native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323887+00:00",
+      "time_iso": "2026-12-16T16:59:39.809301+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1f4f93b5447native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323916+00:00",
+      "time_iso": "2026-12-16T16:59:39.809347+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323961+00:00",
+      "time_iso": "2026-12-16T16:59:39.809412+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,7 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323980+00:00",
+      "time_iso": "2026-12-16T16:59:39.809447+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,7 +406,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.323996+00:00",
+      "time_iso": "2026-12-16T16:59:39.809474+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -430,19 +418,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1ccd6dac0afnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.324011+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "e696d7bd6b",
-      "category": "hot",
-      "title": "中国女足世界杯赛程：6月27日早上8点首轮vs加拿大 末轮vs意大利",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c81a2eb7eenative.htm",
-      "team": "CAN",
-      "time": "1分钟前",
-      "time_iso": "2026-12-16T05:50:21.324031+00:00",
+      "time_iso": "2026-12-16T16:59:39.809500+00:00",
       "source": "直播吧",
       "is_hot": false
     }
