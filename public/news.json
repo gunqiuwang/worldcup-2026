@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T16:59:41.859108+00:00",
-  "count": 35,
+  "updated_at": "2026-12-16T23:56:07.385294+00:00",
+  "count": 37,
   "articles": [
     {
       "id": "9f7eb2a1ba",
@@ -10,7 +10,55 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cf8ac1316native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.810604+00:00",
+      "time_iso": "2026-12-16T23:56:05.782748+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "df16aee15f",
+      "category": "hot",
+      "title": "乌姆蒂蒂：世界杯夺冠是最好也是最坏的时刻，重来仍会参赛",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644652766.html",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:07.384873+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "3edb86ae70",
+      "category": "injury",
+      "title": "内马尔：世界杯后不用担心受伤让我踢得放松许多 我想留在桑托斯",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
+      "team": "BRA",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:05.782771+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "102e545ef8",
+      "category": "hot",
+      "title": "意大利3-1击败西班牙，首夺U17世界杯冠军",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644630458.html",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:07.385070+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "195b2b6e65",
+      "category": "hot",
+      "title": "历史首人！官方：梅西当选2026赛季美职联MVP，连续3赛季获此奖项",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21565bb62f8native.htm",
+      "team": "ARG",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:05.783586+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -27,14 +75,14 @@
       "is_hot": false
     },
     {
-      "id": "3edb86ae70",
-      "category": "injury",
-      "title": "内马尔：世界杯后不用担心受伤让我踢得放松许多 我想留在桑托斯",
+      "id": "c73169e424",
+      "category": "hot",
+      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
-      "team": "BRA",
+      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
+      "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.810630+00:00",
+      "time_iso": "2026-12-16T23:56:05.783963+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -51,14 +99,14 @@
       "is_hot": false
     },
     {
-      "id": "195b2b6e65",
+      "id": "985ca634f8",
       "category": "hot",
-      "title": "历史首人！官方：梅西当选2026赛季美职联MVP，连续3赛季获此奖项",
+      "title": "请神了！亚马尔24欧洲杯26世界杯决赛前都在大巴上听音乐闭目养神",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21565bb62f8native.htm",
-      "team": "ARG",
-      "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.811720+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b211c02878e3native.htm",
+      "team": "ESP",
+      "time": "1天前",
+      "time_iso": "2026-12-15T11:18:02.948235+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -75,14 +123,14 @@
       "is_hot": false
     },
     {
-      "id": "c73169e424",
+      "id": "a1fd8162cc",
       "category": "hot",
-      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
+      "title": "巴乔：当年为意大利队拒绝皇萨多特 世界杯见梅西最难忘他的谦逊",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.812323+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfdc3b5b50native.htm",
+      "team": "ARG",
+      "time": "1天前",
+      "time_iso": "2026-12-15T11:18:02.948822+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -99,14 +147,14 @@
       "is_hot": false
     },
     {
-      "id": "985ca634f8",
+      "id": "114d3dd8e0",
       "category": "hot",
-      "title": "请神了！亚马尔24欧洲杯26世界杯决赛前都在大巴上听音乐闭目养神",
+      "title": "谷歌发布2026年日本热搜运动员：中村敬斗第一，哈兰德、梅西上榜",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b211c02878e3native.htm",
-      "team": "ESP",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b1a314b362adnative.htm",
+      "team": "ARG",
       "time": "1天前",
-      "time_iso": "2026-12-15T11:18:02.948235+00:00",
+      "time_iso": "2026-12-15T11:18:02.948934+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -121,30 +169,6 @@
       "time_iso": "2026-12-14T13:45:23.114776+00:00",
       "source": "虎扑",
       "is_hot": false
-    },
-    {
-      "id": "a1fd8162cc",
-      "category": "hot",
-      "title": "巴乔：当年为意大利队拒绝皇萨多特 世界杯见梅西最难忘他的谦逊",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfdc3b5b50native.htm",
-      "team": "ARG",
-      "time": "1天前",
-      "time_iso": "2026-12-15T11:18:02.948822+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "114d3dd8e0",
-      "category": "hot",
-      "title": "谷歌发布2026年日本热搜运动员：中村敬斗第一，哈兰德、梅西上榜",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b1a314b362adnative.htm",
-      "team": "ARG",
-      "time": "1天前",
-      "time_iso": "2026-12-15T11:18:02.948934+00:00",
-      "source": "直播吧",
-      "is_hot": true
     },
     {
       "id": "79ee90d753",
@@ -183,78 +207,6 @@
       "is_hot": true
     },
     {
-      "id": "ac257cd85b",
-      "category": "hot",
-      "title": "德转列U17世界杯历史8大球星：内马尔孙兴慜同届 6人巅峰身价破亿",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-01/6b0defc1a3473native.htm",
-      "team": "BRA",
-      "time": "2天前",
-      "time_iso": "2026-12-13T23:40:29.681247+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "4412e2800f",
-      "category": "hot",
-      "title": "亚马尔：有点不对劲，梅西才夺1次世界杯，我已拿欧洲杯+世界杯",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1c14b8262efnative.htm",
-      "team": "ESP",
-      "time": "2天前",
-      "time_iso": "2026-12-13T23:40:29.682432+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "b16d10b05a",
-      "category": "hot",
-      "title": "直面梅西！亚马尔谈世界杯决赛：历史最佳在场，阿根廷最具观赏性",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1c0f29c2d2dnative.htm",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-13T23:40:29.682456+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "a513bcc4d6",
-      "category": "hot",
-      "title": "帕雷德斯：父亲出事后梅西在世界杯期间非常痛苦，我为他感到骄傲",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b19e46f368c7native.htm",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-13T23:40:29.682622+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "98022ec4b5",
-      "category": "hot",
-      "title": "帕雷德斯：梅西德保罗不知道我差点无缘世界杯，那晚我根本睡不着",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b19de37b8b21native.htm",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-13T23:40:29.682648+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "60ed977f9a",
-      "category": "hot",
-      "title": "葡媒列2026俱乐部射手榜：凯恩41球第3 梅西30球第17 C罗28球第19",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b19101b9eeacnative.htm",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-13T23:40:29.682684+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
       "id": "0d4d66891f",
       "category": "hot",
       "title": "中国足协也有份！FIFA官方：将投入64亿美元，每个足协可获2500万",
@@ -262,7 +214,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22acd8221a0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.808461+00:00",
+      "time_iso": "2026-12-16T23:56:05.781107+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -274,7 +226,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22ab1d309c2native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.808552+00:00",
+      "time_iso": "2026-12-16T23:56:05.781206+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -286,7 +238,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22a91ff04d0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.808591+00:00",
+      "time_iso": "2026-12-16T23:56:05.781234+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -298,7 +250,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b226a7a5cb69native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.808673+00:00",
+      "time_iso": "2026-12-16T23:56:05.781299+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -310,7 +262,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21226387106native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.808774+00:00",
+      "time_iso": "2026-12-16T23:56:05.781399+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -322,7 +274,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-11-08/6af05ad2e8338native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.808987+00:00",
+      "time_iso": "2026-12-16T23:56:05.781555+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -334,7 +286,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfeac91823native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.809211+00:00",
+      "time_iso": "2026-12-16T23:56:05.781710+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +298,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b209f99f1376native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.809273+00:00",
+      "time_iso": "2026-12-16T23:56:05.781753+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +310,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b209d8aa2435native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.809301+00:00",
+      "time_iso": "2026-12-16T23:56:05.781773+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +322,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1f4f93b5447native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.809347+00:00",
+      "time_iso": "2026-12-16T23:56:05.781806+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.809412+00:00",
+      "time_iso": "2026-12-16T23:56:05.781852+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.809447+00:00",
+      "time_iso": "2026-12-16T23:56:05.781875+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.809474+00:00",
+      "time_iso": "2026-12-16T23:56:05.781896+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,7 +370,79 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1ccd6dac0afnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-16T16:59:39.809500+00:00",
+      "time_iso": "2026-12-16T23:56:05.781915+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "e696d7bd6b",
+      "category": "hot",
+      "title": "中国女足世界杯赛程：6月27日早上8点首轮vs加拿大 末轮vs意大利",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c81a2eb7eenative.htm",
+      "team": "CAN",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:05.781938+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "379517e982",
+      "category": "hot",
+      "title": "早报：女足世界杯抽签揭晓，中国女足遭遇加拿大、意大利",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c68adae56dnative.htm",
+      "team": "CAN",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:05.781958+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "4595bb5dad",
+      "category": "hot",
+      "title": "16强战D组vsC组！中国女足若世界杯小组出线，或遇卫冕冠军西班牙",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c407177e83native.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:05.781985+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "361ab00493",
+      "category": "hot",
+      "title": "会抽到谁？女足世界杯抽签仪式明天00:30进行，中国女足第三档",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1ba0f088a20native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:05.782009+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "4430338c29",
+      "category": "hot",
+      "title": "女足世界杯历史射手榜：玛塔17球领跑，孙雯11球并列第五",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b1a4222b02eanative.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:05.782033+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "30ed6bc860",
+      "category": "hot",
+      "title": "常卫魏：明年力争拿下前两场奥预赛，带着好的状态争取世界杯出线",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b190451c5fbcnative.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-16T23:56:05.782051+00:00",
       "source": "直播吧",
       "is_hot": false
     }
