@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:37:30.615461+00:00",
+  "updated_at": "2026-12-17T12:47:58.430807+00:00",
   "count": 38,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cf8ac1316native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.658028+00:00",
+      "time_iso": "2026-12-17T12:47:55.620005+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,7 +21,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644675100.html",
       "team": "ARG",
-      "time": "1分钟前",
+      "time": "7小时前",
       "time_iso": "2026-12-17T05:37:30.615031+00:00",
       "source": "虎扑",
       "is_hot": true
@@ -34,7 +34,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.658043+00:00",
+      "time_iso": "2026-12-17T12:47:55.620026+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,7 +45,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644652766.html",
       "team": "",
-      "time": "5小时前",
+      "time": "12小时前",
       "time_iso": "2026-12-16T23:56:07.384873+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -58,7 +58,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21565bb62f8native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.658755+00:00",
+      "time_iso": "2026-12-17T12:47:55.620923+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -69,7 +69,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644630458.html",
       "team": "ESP",
-      "time": "5小时前",
+      "time": "12小时前",
       "time_iso": "2026-12-16T23:56:07.385070+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -82,7 +82,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.659051+00:00",
+      "time_iso": "2026-12-17T12:47:55.621350+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -93,7 +93,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644626611.html",
       "team": "ESP",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-15T11:18:06.266970+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -105,7 +105,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b211c02878e3native.htm",
       "team": "ESP",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-15T11:18:02.948235+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -117,7 +117,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644626603.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-15T11:18:06.267043+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -129,7 +129,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfdc3b5b50native.htm",
       "team": "ARG",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-15T11:18:02.948822+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -141,7 +141,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644624208.html",
       "team": "ARG",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-15T11:18:06.267190+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -153,7 +153,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b1a314b362adnative.htm",
       "team": "ARG",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-15T11:18:02.948934+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -219,62 +219,50 @@
       "is_hot": true
     },
     {
-      "id": "ca244b7921",
+      "id": "398b93c681",
       "category": "hot",
-      "title": "国青力争参赛！官方：U20世界杯明年9月17日-10月10日进行",
+      "title": "亚冠2淘汰赛申花先主后客战狮城水手，2027年2月10日、17日进行",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b23649273ce3native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b23cd0762154native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.656531+00:00",
+      "time_iso": "2026-12-17T12:47:55.618159+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "ed4acc33e5",
+      "id": "83250d6d22",
       "category": "hot",
-      "title": "突围更难了！国足若想从附加赛进世界杯 至少淘汰1支南美或非洲队",
+      "title": "记者谈申花亚冠2抽签：对手外援众多+申花外援没到位，比赛不好踢",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b23477661f61native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b23a1b9374f2native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.656633+00:00",
+      "time_iso": "2026-12-17T12:47:55.618296+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "7dac6c6cc8",
+      "id": "eaa811cf19",
       "category": "hot",
-      "title": "马宁：若杜健鑫能站在我头顶上执裁世界杯决赛，我一定全力托举他",
+      "title": "申花对手！狮城水手亚冠二小组赛5场零封，进15球最多、丢1球最少",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b234eace5198native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b239d204be31native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.656664+00:00",
+      "time_iso": "2026-12-17T12:47:55.618332+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "6e15eadc99",
+      "id": "1e994a516f",
       "category": "hot",
-      "title": "没有64队！2030世界杯维持48队参赛，南美足联64队扩军提议落空",
+      "title": "亚冠2淘汰赛抽签：上海申花对阵狮城水手，16强战先主后客",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b2349e723630native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b23746e96393native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.656726+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "9563dd4c0c",
-      "category": "tactical",
-      "title": "米体评U17世界杯最佳阵容：赵松源中锋，意大利4人",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b2346773727dnative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.656757+00:00",
+      "time_iso": "2026-12-17T12:47:55.618391+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -286,19 +274,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21226387106native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.656794+00:00",
+      "time_iso": "2026-12-17T12:47:55.618446+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "bcd226cbd1",
+      "id": "e0b13eca70",
       "category": "hot",
-      "title": "2026中乙共360场比赛，现场观众总人数534767人次，场均1490人",
+      "title": "D组头名！泰山名宿殷铁生率山东U16男足晋级三大球运动会八强",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-11-08/6af05ad2e8338native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e105d568a4native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.656963+00:00",
+      "time_iso": "2026-12-17T12:47:55.618580+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -310,7 +298,31 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b226a7a5cb69native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657058+00:00",
+      "time_iso": "2026-12-17T12:47:55.618757+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "ed4acc33e5",
+      "category": "hot",
+      "title": "突围更难了！国足若想从附加赛进世界杯 至少淘汰1支南美或非洲队",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b23477661f61native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-17T12:47:55.618829+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "6e15eadc99",
+      "category": "hot",
+      "title": "没有64队！2030世界杯维持48队参赛，南美足联64队扩军提议落空",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b2349e723630native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-17T12:47:55.618852+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -322,7 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22acd8221a0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657118+00:00",
+      "time_iso": "2026-12-17T12:47:55.618874+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -334,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22ab1d309c2native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657135+00:00",
+      "time_iso": "2026-12-17T12:47:55.618898+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22a91ff04d0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657153+00:00",
+      "time_iso": "2026-12-17T12:47:55.618922+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b209f99f1376native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657185+00:00",
+      "time_iso": "2026-12-17T12:47:55.618964+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b209d8aa2435native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657200+00:00",
+      "time_iso": "2026-12-17T12:47:55.618988+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1f4f93b5447native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657228+00:00",
+      "time_iso": "2026-12-17T12:47:55.619026+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,7 +406,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657262+00:00",
+      "time_iso": "2026-12-17T12:47:55.619063+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,7 +418,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657281+00:00",
+      "time_iso": "2026-12-17T12:47:55.619090+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,7 +430,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657297+00:00",
+      "time_iso": "2026-12-17T12:47:55.619112+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -430,7 +442,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1ccd6dac0afnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657312+00:00",
+      "time_iso": "2026-12-17T12:47:55.619133+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -442,19 +454,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c81a2eb7eenative.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657332+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "379517e982",
-      "category": "hot",
-      "title": "早报：女足世界杯抽签揭晓，中国女足遭遇加拿大、意大利",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c68adae56dnative.htm",
-      "team": "CAN",
-      "time": "1分钟前",
-      "time_iso": "2026-12-17T05:37:27.657347+00:00",
+      "time_iso": "2026-12-17T12:47:55.619159+00:00",
       "source": "直播吧",
       "is_hot": false
     }
