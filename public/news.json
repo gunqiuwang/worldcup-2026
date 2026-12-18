@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18T04:58:46.042543+00:00",
-  "count": 40,
+  "updated_at": "2026-12-18T12:26:39.059365+00:00",
+  "count": 37,
   "articles": [
     {
-      "id": "9f7eb2a1ba",
+      "id": "2c9afe3699",
       "category": "hot",
-      "title": "内马尔：世界杯后感觉轻松多了，不再担心自己不会被国家队征召",
+      "title": "梅里诺谈伤愈后连场绝杀：我曾怀疑自己还能否在世界杯上发挥作用",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cf8ac1316native.htm",
-      "team": "BRA",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b24f2d98fa58native.htm",
+      "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.793742+00:00",
+      "time_iso": "2026-12-18T12:26:32.556651+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,20 +21,20 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644675100.html",
       "team": "ARG",
-      "time": "23小时前",
+      "time": "1天前",
       "time_iso": "2026-12-17T05:37:30.615031+00:00",
       "source": "虎扑",
       "is_hot": true
     },
     {
-      "id": "3edb86ae70",
-      "category": "injury",
-      "title": "内马尔：世界杯后不用担心受伤让我踢得放松许多 我想留在桑托斯",
+      "id": "9f7eb2a1ba",
+      "category": "hot",
+      "title": "内马尔：世界杯后感觉轻松多了，不再担心自己不会被国家队征召",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cf8ac1316native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.793763+00:00",
+      "time_iso": "2026-12-18T12:26:32.557313+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,8 +45,32 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644699043.html",
       "team": "",
-      "time": "1分钟前",
+      "time": "7小时前",
       "time_iso": "2026-12-18T04:58:46.041941+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "3edb86ae70",
+      "category": "injury",
+      "title": "内马尔：世界杯后不用担心受伤让我踢得放松许多 我想留在桑托斯",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
+      "team": "BRA",
+      "time": "1分钟前",
+      "time_iso": "2026-12-18T12:26:32.557338+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "a24a86f2d0",
+      "category": "hot",
+      "title": "被欧足联批评后，FIFA或被迫修改世界杯补水时间+中场表演",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644697019.html",
+      "team": "",
+      "time": "7小时前",
+      "time_iso": "2026-12-18T04:58:46.042055+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -58,19 +82,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21565bb62f8native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.794624+00:00",
+      "time_iso": "2026-12-18T12:26:32.558367+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "a24a86f2d0",
+      "id": "3cc4b061d1",
       "category": "hot",
-      "title": "被欧足联批评后，FIFA或被迫修改世界杯补水时间+中场表演",
+      "title": "名宿：我觉得凯恩会回英超，下届世界杯他仍是三狮主力前锋",
       "summary": "",
-      "url": "https://bbs.hupu.com/644697019.html",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:46.042055+00:00",
+      "url": "https://bbs.hupu.com/644693152.html",
+      "team": "ENG",
+      "time": "7小时前",
+      "time_iso": "2026-12-18T04:58:46.042149+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -82,31 +106,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.795023+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "3cc4b061d1",
-      "category": "hot",
-      "title": "名宿：我觉得凯恩会回英超，下届世界杯他仍是三狮主力前锋",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644693152.html",
-      "team": "ENG",
-      "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:46.042149+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "985ca634f8",
-      "category": "hot",
-      "title": "请神了！亚马尔24欧洲杯26世界杯决赛前都在大巴上听音乐闭目养神",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b211c02878e3native.htm",
-      "team": "ESP",
-      "time": "2天前",
-      "time_iso": "2026-12-15T11:18:02.948235+00:00",
+      "time_iso": "2026-12-18T12:26:32.558860+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -117,22 +117,22 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644637674.html",
       "team": "",
-      "time": "10小时前",
+      "time": "17小时前",
       "time_iso": "2026-12-17T18:54:41.669665+00:00",
       "source": "虎扑",
       "is_hot": false
     },
     {
-      "id": "a1fd8162cc",
+      "id": "69cb83b0a5",
       "category": "hot",
-      "title": "巴乔：当年为意大利队拒绝皇萨多特 世界杯见梅西最难忘他的谦逊",
+      "title": "东体：国足世预赛难度明显增加，冲击世界杯的容错空间收窄",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfdc3b5b50native.htm",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-15T11:18:02.948822+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b24d38f70ff1native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-18T12:26:32.555008+00:00",
       "source": "直播吧",
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "df16aee15f",
@@ -147,16 +147,16 @@
       "is_hot": false
     },
     {
-      "id": "114d3dd8e0",
+      "id": "5347f7b6f4",
       "category": "hot",
-      "title": "谷歌发布2026年日本热搜运动员：中村敬斗第一，哈兰德、梅西上榜",
+      "title": "亚足联主席：沙特承办未来3年亚冠精英联赛八强战、半决赛、决赛",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b1a314b362adnative.htm",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-15T11:18:02.948934+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21226387106native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-18T12:26:32.555171+00:00",
       "source": "直播吧",
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "102e545ef8",
@@ -171,78 +171,6 @@
       "is_hot": false
     },
     {
-      "id": "b053f8a37c",
-      "category": "hot",
-      "title": "津媒：如果国足走到洲际附加赛这一步，距离世界杯入场券更远了",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b24935c879ccnative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.791891+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "90e14a134e",
-      "category": "hot",
-      "title": "U17世界杯：意大利3-1西班牙夺冠，兰迪破门",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644626611.html",
-      "team": "ESP",
-      "time": "2天前",
-      "time_iso": "2026-12-15T11:18:06.266970+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "19e7a1156d",
-      "category": "hot",
-      "title": "王钰栋有望踢欧战？中日德兰晋级欧协联附加赛，淘汰赛可补报3人",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b248e7c6595enative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.791971+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "621e5f39c7",
-      "category": "hot",
-      "title": "意大利U17首夺世界杯冠军，成为第12支问鼎该项赛事的球队",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644626603.html",
-      "team": "",
-      "time": "2天前",
-      "time_iso": "2026-12-15T11:18:06.267043+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "5347f7b6f4",
-      "category": "hot",
-      "title": "亚足联主席：沙特承办未来3年亚冠精英联赛八强战、半决赛、决赛",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21226387106native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792053+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "e63ca5ada9",
-      "category": "hot",
-      "title": "ESPN解说罗马德比时暗讽：VAR追溯那么远只有世界杯的阿根廷",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644624208.html",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-15T11:18:06.267190+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
       "id": "e0b13eca70",
       "category": "hot",
       "title": "D组头名！泰山名宿殷铁生率山东U16男足晋级三大球运动会八强",
@@ -250,7 +178,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e105d568a4native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792188+00:00",
+      "time_iso": "2026-12-18T12:26:32.555343+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -262,7 +190,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b226a7a5cb69native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792355+00:00",
+      "time_iso": "2026-12-18T12:26:32.555535+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "b053f8a37c",
+      "category": "hot",
+      "title": "津媒：如果国足走到洲际附加赛这一步，距离世界杯入场券更远了",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b24935c879ccnative.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-18T12:26:32.555631+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -274,7 +214,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b23477661f61native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792438+00:00",
+      "time_iso": "2026-12-18T12:26:32.555679+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -286,7 +226,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b2349e723630native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792462+00:00",
+      "time_iso": "2026-12-18T12:26:32.555707+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -298,7 +238,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22acd8221a0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792486+00:00",
+      "time_iso": "2026-12-18T12:26:32.555735+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -310,7 +250,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22ab1d309c2native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792509+00:00",
+      "time_iso": "2026-12-18T12:26:32.555764+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -322,7 +262,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22a91ff04d0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792531+00:00",
+      "time_iso": "2026-12-18T12:26:32.555792+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -334,7 +274,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b209f99f1376native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792574+00:00",
+      "time_iso": "2026-12-18T12:26:32.555845+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +286,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b209d8aa2435native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792596+00:00",
+      "time_iso": "2026-12-18T12:26:32.555872+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +298,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792638+00:00",
+      "time_iso": "2026-12-18T12:26:32.555913+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +310,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792676+00:00",
+      "time_iso": "2026-12-18T12:26:32.555946+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +322,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792698+00:00",
+      "time_iso": "2026-12-18T12:26:32.555974+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,7 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1ccd6dac0afnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792719+00:00",
+      "time_iso": "2026-12-18T12:26:32.556000+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c81a2eb7eenative.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792745+00:00",
+      "time_iso": "2026-12-18T12:26:32.556033+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c68adae56dnative.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792767+00:00",
+      "time_iso": "2026-12-18T12:26:32.556060+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -430,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c407177e83native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792797+00:00",
+      "time_iso": "2026-12-18T12:26:32.556102+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -442,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-11/6b1ba0f088a20native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792823+00:00",
+      "time_iso": "2026-12-18T12:26:32.556155+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -454,7 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b1a4222b02eanative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792850+00:00",
+      "time_iso": "2026-12-18T12:26:32.556191+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -466,7 +406,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b190451c5fbcnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792871+00:00",
+      "time_iso": "2026-12-18T12:26:32.556230+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -478,7 +418,31 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b18bda11dff2native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-18T04:58:42.792896+00:00",
+      "time_iso": "2026-12-18T12:26:32.556263+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "75fc63ce88",
+      "category": "hot",
+      "title": "中国女足第三档！官方：卡卡等人担任巴西女足世界杯抽签嘉宾",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b18bdeae48a6native.htm",
+      "team": "BRA",
+      "time": "1分钟前",
+      "time_iso": "2026-12-18T12:26:32.556292+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "7e259a7181",
+      "category": "hot",
+      "title": "联赛杯半决赛对阵：曼城vs埃弗顿，利物浦vs水晶宫",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b2461c0cfc5enative.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-18T12:26:32.556752+00:00",
       "source": "直播吧",
       "is_hot": false
     }
