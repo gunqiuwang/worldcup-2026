@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T22:54:58.841564+00:00",
-  "count": 47,
+  "updated_at": "2026-12-22T06:27:40.793563+00:00",
+  "count": 46,
   "articles": [
     {
       "id": "a698c1098c",
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b292e9d50e56native.htm",
       "team": "ENG",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.028364+00:00",
+      "time_iso": "2026-12-22T06:27:35.591722+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,10 +21,34 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644754633.html",
       "team": "ARG",
-      "time": "23小时前",
+      "time": "1天前",
       "time_iso": "2026-12-20T23:19:19.380153+00:00",
       "source": "虎扑",
       "is_hot": true
+    },
+    {
+      "id": "e2685a7999",
+      "category": "hot",
+      "title": "梅西和帕雷德斯获2026年足球项目奥林匹亚奖，后者上台领奖",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b29dd4357a1anative.htm",
+      "team": "ARG",
+      "time": "1分钟前",
+      "time_iso": "2026-12-22T06:27:35.592354+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "30e93cdd63",
+      "category": "hot",
+      "title": "埃弗拉：世界杯有人带节奏说阿根廷人是种族主义者，是谎言",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644805687.html",
+      "team": "ARG",
+      "time": "1分钟前",
+      "time_iso": "2026-12-22T06:27:40.793010+00:00",
+      "source": "虎扑",
+      "is_hot": false
     },
     {
       "id": "9943a75c6d",
@@ -34,7 +58,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-20/6b276315e486dnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.029249+00:00",
+      "time_iso": "2026-12-22T06:27:35.592530+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,7 +69,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644821766.html",
       "team": "JPN",
-      "time": "1分钟前",
+      "time": "7小时前",
       "time_iso": "2026-12-21T22:54:58.841151+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -58,7 +82,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.029644+00:00",
+      "time_iso": "2026-12-22T06:27:35.592917+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -69,7 +93,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644797644.html",
       "team": "",
-      "time": "8小时前",
+      "time": "15小时前",
       "time_iso": "2026-12-21T14:52:33.121170+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -82,7 +106,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.029937+00:00",
+      "time_iso": "2026-12-22T06:27:35.593160+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -93,7 +117,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644768453.html",
       "team": "",
-      "time": "23小时前",
+      "time": "1天前",
       "time_iso": "2026-12-20T23:19:19.380000+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -105,7 +129,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cf8ac1316native.htm",
       "team": "BRA",
-      "time": "17小时前",
+      "time": "1天前",
       "time_iso": "2026-12-21T05:10:51.125086+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -129,7 +153,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-05/6b13cefdb061anative.htm",
       "team": "BRA",
-      "time": "23小时前",
+      "time": "1天前",
       "time_iso": "2026-12-20T23:19:17.305425+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -153,7 +177,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b25947c623c6native.htm",
       "team": "ARG",
-      "time": "23小时前",
+      "time": "1天前",
       "time_iso": "2026-12-20T23:19:17.306059+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -177,7 +201,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21565bb62f8native.htm",
       "team": "ARG",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-20T00:40:35.167983+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -219,14 +243,14 @@
       "is_hot": false
     },
     {
-      "id": "04c7e04673",
+      "id": "1587241813",
       "category": "hot",
-      "title": "黄健翔：不是什么比赛都能叫小世界杯，那不是巅峰，是疯癫",
+      "title": "U17女足亚洲杯抽签仪式将于12月22日15:00在吉隆坡举行",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28da555fc54native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b29ef1d7b3bdnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.026458+00:00",
+      "time_iso": "2026-12-22T06:27:35.589767+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -250,7 +274,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28ac627c829native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.026580+00:00",
+      "time_iso": "2026-12-22T06:27:35.589900+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -274,7 +298,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b25f7f37d0fcnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.026644+00:00",
+      "time_iso": "2026-12-22T06:27:35.589952+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -298,7 +322,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21226387106native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.026738+00:00",
+      "time_iso": "2026-12-22T06:27:35.590034+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -322,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-20/6b27544463a2bnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.026784+00:00",
+      "time_iso": "2026-12-22T06:27:35.590089+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b226a7a5cb69native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.026980+00:00",
+      "time_iso": "2026-12-22T06:27:35.590279+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,20 +394,8 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-20/6b2793c5a51canative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027018+00:00",
+      "time_iso": "2026-12-22T06:27:35.590313+00:00",
       "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "d8948d632b",
-      "category": "hot",
-      "title": "【集锦】水晶宫1-0桑德兰进英联杯四强，昆滕-廷贝尔破门",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644709735.html",
-      "team": "",
-      "time": "2天前",
-      "time_iso": "2026-12-18T23:30:33.508021+00:00",
-      "source": "虎扑",
       "is_hot": false
     },
     {
@@ -394,20 +406,8 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b24d38f70ff1native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027052+00:00",
+      "time_iso": "2026-12-22T06:27:35.590356+00:00",
       "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "5e0d9b574c",
-      "category": "hot",
-      "title": "【集锦】利物浦4-2伯恩茅斯进英联杯四强，穆尼奥斯双响",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644709565.html",
-      "team": "",
-      "time": "2天前",
-      "time_iso": "2026-12-18T23:30:33.508093+00:00",
-      "source": "虎扑",
       "is_hot": false
     },
     {
@@ -418,7 +418,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b24935c879ccnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027079+00:00",
+      "time_iso": "2026-12-22T06:27:35.590383+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -430,7 +430,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b23477661f61native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027129+00:00",
+      "time_iso": "2026-12-22T06:27:35.590423+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -442,7 +442,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-17/6b2349e723630native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027151+00:00",
+      "time_iso": "2026-12-22T06:27:35.590445+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -454,7 +454,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22acd8221a0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027176+00:00",
+      "time_iso": "2026-12-22T06:27:35.590470+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -466,7 +466,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22ab1d309c2native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027199+00:00",
+      "time_iso": "2026-12-22T06:27:35.590492+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -478,7 +478,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-16/6b22a91ff04d0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027221+00:00",
+      "time_iso": "2026-12-22T06:27:35.590514+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -490,7 +490,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027255+00:00",
+      "time_iso": "2026-12-22T06:27:35.590540+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -502,7 +502,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027282+00:00",
+      "time_iso": "2026-12-22T06:27:35.590567+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -514,7 +514,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027304+00:00",
+      "time_iso": "2026-12-22T06:27:35.590588+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -526,7 +526,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1ccd6dac0afnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027326+00:00",
+      "time_iso": "2026-12-22T06:27:35.590608+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -538,7 +538,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c81a2eb7eenative.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027354+00:00",
+      "time_iso": "2026-12-22T06:27:35.590635+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -550,19 +550,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c68adae56dnative.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027375+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "4595bb5dad",
-      "category": "hot",
-      "title": "16强战D组vsC组！中国女足若世界杯小组出线，或遇卫冕冠军西班牙",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1c407177e83native.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-21T22:54:57.027406+00:00",
+      "time_iso": "2026-12-22T06:27:35.590658+00:00",
       "source": "直播吧",
       "is_hot": false
     }
