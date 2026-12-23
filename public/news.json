@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T11:20:26.495151+00:00",
-  "count": 44,
+  "updated_at": "2026-12-23T18:54:55.965452+00:00",
+  "count": 42,
   "articles": [
     {
       "id": "3489877d59",
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b9d9a7ed35native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.757874+00:00",
+      "time_iso": "2026-12-23T18:54:54.299702+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,7 +21,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644849601.html",
       "team": "",
-      "time": "1分钟前",
+      "time": "7小时前",
       "time_iso": "2026-12-23T11:20:26.494701+00:00",
       "source": "虎扑",
       "is_hot": true
@@ -34,7 +34,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b7eae69a56native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.758136+00:00",
+      "time_iso": "2026-12-23T18:54:54.299753+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -58,7 +58,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2afa573658dnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.759170+00:00",
+      "time_iso": "2026-12-23T18:54:54.300979+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -69,32 +69,8 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644859335.html",
       "team": "",
-      "time": "1分钟前",
+      "time": "7小时前",
       "time_iso": "2026-12-23T11:20:26.494420+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "b745e4d74d",
-      "category": "hot",
-      "title": "卫报2026百大球星41-70：C罗排在第60，萨拉赫64、维尔茨66",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b2a3b49371native.htm",
-      "team": "GER",
-      "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.759513+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "aa6ea53671",
-      "category": "hot",
-      "title": "恩古莫哈：坚信自己未来能拿金球；未来5年想冲击世界杯欧冠",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644854242.html",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:26.494605+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -106,19 +82,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b15c08d847native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.759776+00:00",
+      "time_iso": "2026-12-23T18:54:54.301441+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "72a8330fc7",
+      "id": "aa6ea53671",
       "category": "hot",
-      "title": "2026年足坛身价涨幅榜：迪奥曼德涨7500万欧居首，奥利塞第2",
+      "title": "恩古莫哈：坚信自己未来能拿金球；未来5年想冲击世界杯欧冠",
       "summary": "",
-      "url": "https://bbs.hupu.com/644849831.html",
+      "url": "https://bbs.hupu.com/644854242.html",
       "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:26.494662+00:00",
+      "time": "7小时前",
+      "time_iso": "2026-12-23T11:20:26.494605+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -130,19 +106,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2adb8593d48native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.759820+00:00",
+      "time_iso": "2026-12-23T18:54:54.301475+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "1b0c4ce810",
+      "id": "72a8330fc7",
       "category": "hot",
-      "title": "略伦特：在大都会球场赢得欧冠，甚至比赢得世界杯还要特别",
+      "title": "2026年足坛身价涨幅榜：迪奥曼德涨7500万欧居首，奥利塞第2",
       "summary": "",
-      "url": "https://bbs.hupu.com/644832206.html",
+      "url": "https://bbs.hupu.com/644849831.html",
       "team": "",
-      "time": "9小时前",
-      "time_iso": "2026-12-23T02:04:16.229377+00:00",
+      "time": "7小时前",
+      "time_iso": "2026-12-23T11:20:26.494662+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -154,7 +130,31 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b29dd4357a1anative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.759863+00:00",
+      "time_iso": "2026-12-23T18:54:54.301563+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "1b0c4ce810",
+      "category": "hot",
+      "title": "略伦特：在大都会球场赢得欧冠，甚至比赢得世界杯还要特别",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644832206.html",
+      "team": "",
+      "time": "16小时前",
+      "time_iso": "2026-12-23T02:04:16.229377+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "c73169e424",
+      "category": "hot",
+      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-23T18:54:54.302104+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -171,14 +171,14 @@
       "is_hot": false
     },
     {
-      "id": "c73169e424",
+      "id": "72431c421f",
       "category": "hot",
-      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
+      "title": "森保一谈世界杯遭巴西逆转：真的很不甘心，当时应该防得更积极些",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
-      "team": "ESP",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
+      "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.760391+00:00",
+      "time_iso": "2026-12-23T18:54:54.302490+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -202,7 +202,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2ad5286c918native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.760608+00:00",
+      "time_iso": "2026-12-23T18:54:54.302826+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -213,20 +213,20 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644797644.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-21T14:52:33.121170+00:00",
       "source": "虎扑",
       "is_hot": false
     },
     {
-      "id": "72431c421f",
+      "id": "b745e4d74d",
       "category": "hot",
-      "title": "森保一谈世界杯遭巴西逆转：真的很不甘心，当时应该防得更积极些",
+      "title": "卫报2026百大球星41-70：C罗排在第60，萨拉赫64、维尔茨66",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
-      "team": "BRA",
-      "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.760836+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b2a3b49371native.htm",
+      "team": "GER",
+      "time": "7小时前",
+      "time_iso": "2026-12-23T11:20:24.759513+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -249,7 +249,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b2a84f04fab6native.htm",
       "team": "ESP",
-      "time": "9小时前",
+      "time": "16小时前",
       "time_iso": "2026-12-23T02:04:14.524376+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -273,7 +273,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-20/6b276315e486dnative.htm",
       "team": "",
-      "time": "9小时前",
+      "time": "16小时前",
       "time_iso": "2026-12-23T02:04:14.525253+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -303,18 +303,6 @@
       "is_hot": true
     },
     {
-      "id": "782cc0bdd5",
-      "category": "hot",
-      "title": "MLS官方：穆勒成历史第四位同时获世界杯和美职联冠军的球员",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644767000.html",
-      "team": "",
-      "time": "2天前",
-      "time_iso": "2026-12-20T14:18:20.643401+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
       "id": "9f7eb2a1ba",
       "category": "hot",
       "title": "内马尔：世界杯后感觉轻松多了，不再担心自己不会被国家队征召",
@@ -325,18 +313,6 @@
       "time_iso": "2026-12-21T05:10:51.125086+00:00",
       "source": "直播吧",
       "is_hot": true
-    },
-    {
-      "id": "42bd6baea0",
-      "category": "hot",
-      "title": "世界杯夺冠4周年！恩佐晒照纪念阿根廷卡塔尔世界杯夺冠",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644752350.html",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-20T14:18:20.643583+00:00",
-      "source": "虎扑",
-      "is_hot": false
     },
     {
       "id": "3edb86ae70",
@@ -363,6 +339,18 @@
       "is_hot": true
     },
     {
+      "id": "32c635504f",
+      "category": "hot",
+      "title": "三大球运动会男足U18组半决赛对阵：广东vs湖北，上海vs江苏",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2bcc02cbfe6native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-23T18:54:54.297830+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
       "id": "911a4e5358",
       "category": "hot",
       "title": "🎬 南通支云2026赛季官方纪录片正式上线！",
@@ -370,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b9b7ab2e93native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.756528+00:00",
+      "time_iso": "2026-12-23T18:54:54.297981+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b8e8a0bb3cnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.756652+00:00",
+      "time_iso": "2026-12-23T18:54:54.298045+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b89e2d6e91native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.756691+00:00",
+      "time_iso": "2026-12-23T18:54:54.298085+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,31 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b86d236c8bnative.htm",
       "team": "KOR",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.756733+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "d7919ba7ad",
-      "category": "hot",
-      "title": "体坛：世预赛抽签日期确定！国足36强赛对手明年5.11出炉",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b796a111efnative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.756781+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "61c8581673",
-      "category": "hot",
-      "title": "揭晓国足对手！博主：世预赛亚洲区36强赛明年5月11日抽签",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b5e39dca5anative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.756820+00:00",
+      "time_iso": "2026-12-23T18:54:54.298128+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -442,7 +406,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28ac627c829native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.756884+00:00",
+      "time_iso": "2026-12-23T18:54:54.298185+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -454,7 +418,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b25f7f37d0fcnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.756935+00:00",
+      "time_iso": "2026-12-23T18:54:54.298240+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -466,7 +430,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b21226387106native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.757192+00:00",
+      "time_iso": "2026-12-23T18:54:54.298497+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -478,7 +442,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b2a1c126def3native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.757251+00:00",
+      "time_iso": "2026-12-23T18:54:54.298629+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "d7919ba7ad",
+      "category": "hot",
+      "title": "体坛：世预赛抽签日期确定！国足36强赛对手明年5.11出炉",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b796a111efnative.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-23T18:54:54.298738+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -490,7 +466,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-20/6b2793c5a51canative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.757370+00:00",
+      "time_iso": "2026-12-23T18:54:54.298812+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -502,7 +478,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b24d38f70ff1native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.757408+00:00",
+      "time_iso": "2026-12-23T18:54:54.298852+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -514,7 +490,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b24935c879ccnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.757440+00:00",
+      "time_iso": "2026-12-23T18:54:54.298886+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -526,7 +502,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-23T11:20:24.757478+00:00",
+      "time_iso": "2026-12-23T18:54:54.298920+00:00",
       "source": "直播吧",
       "is_hot": false
     }
