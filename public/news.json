@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:09:00.747537+00:00",
+  "updated_at": "2026-12-24T22:42:30.454744+00:00",
   "count": 38,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cd8485d03bnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.585916+00:00",
+      "time_iso": "2026-12-24T22:42:28.506782+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -34,7 +34,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cde11b3b26native.htm",
       "team": "ENG",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.586119+00:00",
+      "time_iso": "2026-12-24T22:42:28.506898+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,20 +45,20 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644829856.html",
       "team": "USA",
-      "time": "8小时前",
+      "time": "14小时前",
       "time_iso": "2026-12-24T08:38:44.455702+00:00",
       "source": "虎扑",
       "is_hot": false
     },
     {
-      "id": "8eb82b7ee5",
+      "id": "f813fd2611",
       "category": "hot",
-      "title": "起伏不定！马卡：维尼修斯历经动荡的2026，还能冲击足坛巅峰吗？",
+      "title": "2026年助攻榜：奥利塞35助居首，亚马尔次席、梅西第九",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d21456b101native.htm",
-      "team": "BRA",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2d93291159bnative.htm",
+      "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.586749+00:00",
+      "time_iso": "2026-12-24T22:42:28.507193+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -75,14 +75,14 @@
       "is_hot": false
     },
     {
-      "id": "9a2cc7285c",
+      "id": "8eb82b7ee5",
       "category": "hot",
-      "title": "TYC：阿根廷国家队重新谈判协议条款，后梅西时代寻求拓展其形象",
+      "title": "起伏不定！马卡：维尼修斯历经动荡的2026，还能冲击足坛巅峰吗？",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b15c08d847native.htm",
-      "team": "ARG",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d21456b101native.htm",
+      "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.587624+00:00",
+      "time_iso": "2026-12-24T22:42:28.507254+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -99,14 +99,14 @@
       "is_hot": false
     },
     {
-      "id": "0107a270d7",
+      "id": "9a2cc7285c",
       "category": "hot",
-      "title": "完美进球！官方：梅西小角度任意球当选迈阿密2026年最佳进球",
+      "title": "TYC：阿根廷国家队重新谈判协议条款，后梅西时代寻求拓展其形象",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2adb8593d48native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b15c08d847native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.587661+00:00",
+      "time_iso": "2026-12-24T22:42:28.507757+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -123,14 +123,14 @@
       "is_hot": false
     },
     {
-      "id": "e2685a7999",
+      "id": "0107a270d7",
       "category": "hot",
-      "title": "梅西和帕雷德斯获2026年足球项目奥林匹亚奖，后者上台领奖",
+      "title": "完美进球！官方：梅西小角度任意球当选迈阿密2026年最佳进球",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b29dd4357a1anative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2adb8593d48native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.587728+00:00",
+      "time_iso": "2026-12-24T22:42:28.507775+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -147,14 +147,14 @@
       "is_hot": false
     },
     {
-      "id": "c73169e424",
+      "id": "e2685a7999",
       "category": "hot",
-      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
+      "title": "梅西和帕雷德斯获2026年足球项目奥林匹亚奖，后者上台领奖",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
-      "team": "ESP",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b29dd4357a1anative.htm",
+      "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.588274+00:00",
+      "time_iso": "2026-12-24T22:42:28.507812+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -171,14 +171,14 @@
       "is_hot": false
     },
     {
-      "id": "72431c421f",
+      "id": "c73169e424",
       "category": "hot",
-      "title": "森保一谈世界杯遭巴西逆转：真的很不甘心，当时应该防得更积极些",
+      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
-      "team": "BRA",
+      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
+      "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.588642+00:00",
+      "time_iso": "2026-12-24T22:42:28.508124+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -195,6 +195,18 @@
       "is_hot": false
     },
     {
+      "id": "72431c421f",
+      "category": "hot",
+      "title": "森保一谈世界杯遭巴西逆转：真的很不甘心，当时应该防得更积极些",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
+      "team": "BRA",
+      "time": "1分钟前",
+      "time_iso": "2026-12-24T22:42:28.508329+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
       "id": "4c30ad32c3",
       "category": "hot",
       "title": "维尼修斯：我梦想为巴西赢得世界杯，但最大的梦想还是回弗拉门戈",
@@ -202,7 +214,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2ad5286c918native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.588964+00:00",
+      "time_iso": "2026-12-24T22:42:28.508511+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -213,7 +225,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b9d9a7ed35native.htm",
       "team": "BRA",
-      "time": "8小时前",
+      "time": "14小时前",
       "time_iso": "2026-12-24T08:38:41.817224+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -225,7 +237,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b7eae69a56native.htm",
       "team": "ESP",
-      "time": "8小时前",
+      "time": "14小时前",
       "time_iso": "2026-12-24T08:38:41.817264+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -237,7 +249,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c86a820c08native.htm",
       "team": "BRA",
-      "time": "8小时前",
+      "time": "14小时前",
       "time_iso": "2026-12-24T08:38:41.817537+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -249,7 +261,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2afa573658dnative.htm",
       "team": "",
-      "time": "17小时前",
+      "time": "22小时前",
       "time_iso": "2026-12-24T00:08:15.394304+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -310,7 +322,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d226a0d751native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.584412+00:00",
+      "time_iso": "2026-12-24T22:42:28.505910+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -322,7 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c82877bc36native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.584604+00:00",
+      "time_iso": "2026-12-24T22:42:28.506051+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -334,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28ac627c829native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.584679+00:00",
+      "time_iso": "2026-12-24T22:42:28.506094+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b25f7f37d0fcnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.584734+00:00",
+      "time_iso": "2026-12-24T22:42:28.506126+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b8e8a0bb3cnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.584970+00:00",
+      "time_iso": "2026-12-24T22:42:28.506266+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b2a1c126def3native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.585018+00:00",
+      "time_iso": "2026-12-24T22:42:28.506292+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c864cd5b63native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.585071+00:00",
+      "time_iso": "2026-12-24T22:42:28.506322+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,7 +406,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b796a111efnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.585118+00:00",
+      "time_iso": "2026-12-24T22:42:28.506349+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,7 +418,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-20/6b2793c5a51canative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.585191+00:00",
+      "time_iso": "2026-12-24T22:42:28.506390+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,7 +430,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c841635432native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.585225+00:00",
+      "time_iso": "2026-12-24T22:42:28.506410+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -430,7 +442,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.585258+00:00",
+      "time_iso": "2026-12-24T22:42:28.506428+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -442,19 +454,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.585291+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "f72c603f62",
-      "category": "hot",
-      "title": "马德兴列外媒看女足世界杯抽签：加拿大和意大利也都觉得是好签",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
-      "team": "CAN",
-      "time": "1分钟前",
-      "time_iso": "2026-12-24T17:08:58.585319+00:00",
+      "time_iso": "2026-12-24T22:42:28.506447+00:00",
       "source": "直播吧",
       "is_hot": false
     }
