@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T05:39:38.479232+00:00",
-  "count": 37,
+  "updated_at": "2026-12-25T13:29:34.622063+00:00",
+  "count": 36,
   "articles": [
     {
       "id": "12eb26e4bd",
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2db89ca4eabnative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.891460+00:00",
+      "time_iso": "2026-12-25T13:29:31.641671+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,20 +21,20 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644849601.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-23T11:20:26.494701+00:00",
       "source": "虎扑",
       "is_hot": true
     },
     {
-      "id": "0f3d6c335a",
+      "id": "3890ecb3d4",
       "category": "hot",
-      "title": "卫报评2026足坛百大球星：凯恩力压亚马尔登顶，梅西第9，C罗第60",
+      "title": "2026年5大联赛助攻榜：B费18次居首，迪马尔科17次、亚马尔15次",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cd8485d03bnative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e0bdd27ecbnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.891663+00:00",
+      "time_iso": "2026-12-25T13:29:31.641882+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,20 +45,20 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644829856.html",
       "team": "USA",
-      "time": "21小时前",
+      "time": "1天前",
       "time_iso": "2026-12-24T08:38:44.455702+00:00",
       "source": "虎扑",
       "is_hot": false
     },
     {
-      "id": "8eb82b7ee5",
+      "id": "0f3d6c335a",
       "category": "hot",
-      "title": "起伏不定！马卡：维尼修斯历经动荡的2026，还能冲击足坛巅峰吗？",
+      "title": "卫报评2026足坛百大球星：凯恩力压亚马尔登顶，梅西第9，C罗第60",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d21456b101native.htm",
-      "team": "BRA",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cd8485d03bnative.htm",
+      "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.892178+00:00",
+      "time_iso": "2026-12-25T13:29:31.642047+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -69,7 +69,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644859335.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-23T11:20:26.494420+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -82,7 +82,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2d93291159bnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.892218+00:00",
+      "time_iso": "2026-12-25T13:29:31.642759+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -93,7 +93,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644854242.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-23T11:20:26.494605+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -106,7 +106,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b15c08d847native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.893090+00:00",
+      "time_iso": "2026-12-25T13:29:31.643010+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -117,7 +117,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644849831.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-23T11:20:26.494662+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -130,7 +130,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2adb8593d48native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.893123+00:00",
+      "time_iso": "2026-12-25T13:29:31.643102+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -154,21 +154,9 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.893651+00:00",
+      "time_iso": "2026-12-25T13:29:31.643466+00:00",
       "source": "直播吧",
       "is_hot": true
-    },
-    {
-      "id": "30e93cdd63",
-      "category": "hot",
-      "title": "埃弗拉：世界杯有人带节奏说阿根廷人是种族主义者，是谎言",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644805687.html",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-22T06:27:40.793010+00:00",
-      "source": "虎扑",
-      "is_hot": false
     },
     {
       "id": "72431c421f",
@@ -178,7 +166,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.894051+00:00",
+      "time_iso": "2026-12-25T13:29:31.643855+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -190,7 +178,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2ad5286c918native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.894416+00:00",
+      "time_iso": "2026-12-25T13:29:31.644143+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "8eb82b7ee5",
+      "category": "hot",
+      "title": "起伏不定！马卡：维尼修斯历经动荡的2026，还能冲击足坛巅峰吗？",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d21456b101native.htm",
+      "team": "BRA",
+      "time": "7小时前",
+      "time_iso": "2026-12-25T05:39:32.892178+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -201,7 +201,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cde11b3b26native.htm",
       "team": "ENG",
-      "time": "6小时前",
+      "time": "14小时前",
       "time_iso": "2026-12-24T22:42:28.506898+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -213,7 +213,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b29dd4357a1anative.htm",
       "team": "ARG",
-      "time": "6小时前",
+      "time": "14小时前",
       "time_iso": "2026-12-24T22:42:28.507812+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -225,7 +225,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b9d9a7ed35native.htm",
       "team": "BRA",
-      "time": "21小时前",
+      "time": "1天前",
       "time_iso": "2026-12-24T08:38:41.817224+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -237,7 +237,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b7eae69a56native.htm",
       "team": "ESP",
-      "time": "21小时前",
+      "time": "1天前",
       "time_iso": "2026-12-24T08:38:41.817264+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -249,7 +249,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c86a820c08native.htm",
       "team": "BRA",
-      "time": "21小时前",
+      "time": "1天前",
       "time_iso": "2026-12-24T08:38:41.817537+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -273,7 +273,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b2a3b49371native.htm",
       "team": "GER",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-23T11:20:24.759513+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -303,38 +303,14 @@
       "is_hot": true
     },
     {
-      "id": "a698c1098c",
+      "id": "b6f782ec72",
       "category": "hot",
-      "title": "打入精彩进球，贝林厄姆社媒庆祝：以正确方式结束2026年赛程！",
+      "title": "留洋成果！三大球万项5场2球2助，淘汰赛连场破门助湖北进决赛",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b292e9d50e56native.htm",
-      "team": "ENG",
-      "time": "2天前",
-      "time_iso": "2026-12-22T06:27:35.591722+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "9e454f4ffb",
-      "category": "hot",
-      "title": "越南媒：越南今年FIFA积分涨幅亚洲第一，球队打进39球阮庭北10球",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2dfc2b07bf9native.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e4457ab4d1native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.889765+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "e1a94ddb6a",
-      "category": "hot",
-      "title": "2026足坛十大新闻：西班牙再登顶，梅罗国家队谢幕，英博逆袭夺冠",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b24fba7a7b8cnative.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.889930+00:00",
+      "time_iso": "2026-12-25T13:29:31.640283+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +322,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c82877bc36native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.890043+00:00",
+      "time_iso": "2026-12-25T13:29:31.640476+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,19 +334,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28ac627c829native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.890112+00:00",
+      "time_iso": "2026-12-25T13:29:31.640546+00:00",
       "source": "直播吧",
       "is_hot": false
     },
     {
-      "id": "0282c987e5",
+      "id": "9ce9efa2dc",
       "category": "hot",
-      "title": "FIFA年度经纪人报告：男足佣金高达13.3亿美元，创下历史第二高",
+      "title": "登录北京国安足球俱乐部小程序，查收你的2026主场观赛数据",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b25f7f37d0fcnative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e0fd5515c5native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.890283+00:00",
+      "time_iso": "2026-12-25T13:29:31.640660+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,19 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b8e8a0bb3cnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.890355+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "0f670f73c6",
-      "category": "hot",
-      "title": "2026年上海市青少年足球联赛完赛，海港U15队最终获得第二名",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b2a1c126def3native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.890418+00:00",
+      "time_iso": "2026-12-25T13:29:31.640760+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d226a0d751native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.890466+00:00",
+      "time_iso": "2026-12-25T13:29:31.640810+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c864cd5b63native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.890502+00:00",
+      "time_iso": "2026-12-25T13:29:31.640843+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -430,7 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b796a111efnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.890552+00:00",
+      "time_iso": "2026-12-25T13:29:31.640887+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -442,7 +406,31 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-20/6b2793c5a51canative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-25T05:39:32.890632+00:00",
+      "time_iso": "2026-12-25T13:29:31.640971+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "26a35aedba",
+      "category": "hot",
+      "title": "2026中国女子金球奖候选：王霜、张琳艳、吴海燕、邵子钦入围",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c841635432native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-25T13:29:31.641001+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "593496c7a9",
+      "category": "hot",
+      "title": "2026中国足球协会杯赛（女子）淘汰赛阶段第一轮比赛赛果",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-25T13:29:31.641033+00:00",
       "source": "直播吧",
       "is_hot": false
     }
