@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T18:43:55.218906+00:00",
-  "count": 34,
+  "updated_at": "2026-12-26T23:30:37.606780+00:00",
+  "count": 35,
   "articles": [
     {
       "id": "9e29ef4d8b",
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2fe161357efnative.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.067435+00:00",
+      "time_iso": "2026-12-26T23:30:35.535609+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,7 +21,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644849961.html",
       "team": "BRA",
-      "time": "13小时前",
+      "time": "17小时前",
       "time_iso": "2026-12-26T05:34:45.118233+00:00",
       "source": "虎扑",
       "is_hot": true
@@ -34,19 +34,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f434e0f39anative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.067493+00:00",
+      "time_iso": "2026-12-26T23:30:35.535705+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "096389553e",
+      "id": "8b9e1a779b",
       "category": "hot",
-      "title": "亚足联官方：世预赛36强赛抽签将于2027年5月11日进行",
+      "title": "意甲2026年射手榜：马伦28球居首，其余球员均不超过19球",
       "summary": "",
-      "url": "https://bbs.hupu.com/644896476.html",
+      "url": "https://bbs.hupu.com/644934758.html",
       "team": "",
-      "time": "5小时前",
-      "time_iso": "2026-12-26T12:48:15.925291+00:00",
+      "time": "1分钟前",
+      "time_iso": "2026-12-26T23:30:37.606175+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -58,19 +58,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2ed061eab6cnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.067538+00:00",
+      "time_iso": "2026-12-26T23:30:35.535776+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "aa6ea53671",
+      "id": "096389553e",
       "category": "hot",
-      "title": "恩古莫哈：坚信自己未来能拿金球；未来5年想冲击世界杯欧冠",
+      "title": "亚足联官方：世预赛36强赛抽签将于2027年5月11日进行",
       "summary": "",
-      "url": "https://bbs.hupu.com/644854242.html",
+      "url": "https://bbs.hupu.com/644896476.html",
       "team": "",
-      "time": "5小时前",
-      "time_iso": "2026-12-26T12:48:15.925445+00:00",
+      "time": "10小时前",
+      "time_iso": "2026-12-26T12:48:15.925291+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -82,7 +82,31 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e0bdd27ecbnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.068184+00:00",
+      "time_iso": "2026-12-26T23:30:35.536747+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "aa6ea53671",
+      "category": "hot",
+      "title": "恩古莫哈：坚信自己未来能拿金球；未来5年想冲击世界杯欧冠",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644854242.html",
+      "team": "",
+      "time": "10小时前",
+      "time_iso": "2026-12-26T12:48:15.925445+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "0f3d6c335a",
+      "category": "hot",
+      "title": "卫报评2026足坛百大球星：凯恩力压亚马尔登顶，梅西第9，C罗第60",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cd8485d03bnative.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-26T23:30:35.536774+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -99,18 +123,6 @@
       "is_hot": false
     },
     {
-      "id": "0f3d6c335a",
-      "category": "hot",
-      "title": "卫报评2026足坛百大球星：凯恩力压亚马尔登顶，梅西第9，C罗第60",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cd8485d03bnative.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.068201+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
       "id": "76a0d00d86",
       "category": "hot",
       "title": "传奇还在继续！梅罗2026表现：C罗51场35球3助，梅西51场41球21助",
@@ -118,7 +130,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f26bacdfd8native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.068269+00:00",
+      "time_iso": "2026-12-26T23:30:35.536895+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -130,7 +142,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2db89ca4eabnative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.068351+00:00",
+      "time_iso": "2026-12-26T23:30:35.537034+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -142,7 +154,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2d93291159bnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.068404+00:00",
+      "time_iso": "2026-12-26T23:30:35.537119+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -154,7 +166,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.068668+00:00",
+      "time_iso": "2026-12-26T23:30:35.537539+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -166,7 +178,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.068912+00:00",
+      "time_iso": "2026-12-26T23:30:35.537966+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -178,7 +190,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2ad5286c918native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.069125+00:00",
+      "time_iso": "2026-12-26T23:30:35.538325+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -189,7 +201,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b15c08d847native.htm",
       "team": "ARG",
-      "time": "18小时前",
+      "time": "23小时前",
       "time_iso": "2026-12-25T23:50:13.791801+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -225,7 +237,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cde11b3b26native.htm",
       "team": "ENG",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-24T22:42:28.506898+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -237,7 +249,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b29dd4357a1anative.htm",
       "team": "ARG",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-24T22:42:28.507812+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -298,7 +310,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f8712d04b0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066304+00:00",
+      "time_iso": "2026-12-26T23:30:35.533833+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -310,7 +322,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2a89b7253a7native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066428+00:00",
+      "time_iso": "2026-12-26T23:30:35.533965+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -322,7 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c82877bc36native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066498+00:00",
+      "time_iso": "2026-12-26T23:30:35.534077+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -334,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d226a0d751native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066680+00:00",
+      "time_iso": "2026-12-26T23:30:35.534369+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c864cd5b63native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066704+00:00",
+      "time_iso": "2026-12-26T23:30:35.534406+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b796a111efnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066734+00:00",
+      "time_iso": "2026-12-26T23:30:35.534453+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c841635432native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066775+00:00",
+      "time_iso": "2026-12-26T23:30:35.534516+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066796+00:00",
+      "time_iso": "2026-12-26T23:30:35.534549+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,7 +406,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066817+00:00",
+      "time_iso": "2026-12-26T23:30:35.534583+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,7 +418,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T18:43:53.066834+00:00",
+      "time_iso": "2026-12-26T23:30:35.534610+00:00",
       "source": "直播吧",
       "is_hot": false
     }
