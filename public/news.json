@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-26T12:48:15.925694+00:00",
+  "updated_at": "2026-12-26T18:43:55.218906+00:00",
   "count": 34,
   "articles": [
     {
-      "id": "5d7fcfc744",
+      "id": "9e29ef4d8b",
       "category": "hot",
-      "title": "英超占一半！2026年终身价TOP100：19岁亚马尔2.5亿领衔 33人上亿",
+      "title": "被低估？阿斯：维尼修斯2026年进33球，超越登贝莱、小蜘蛛等球星",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f434e0f39anative.htm",
-      "team": "ESP",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2fe161357efnative.htm",
+      "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927969+00:00",
+      "time_iso": "2026-12-26T18:43:53.067435+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,20 +21,20 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644849961.html",
       "team": "BRA",
-      "time": "7小时前",
+      "time": "13小时前",
       "time_iso": "2026-12-26T05:34:45.118233+00:00",
       "source": "虎扑",
       "is_hot": true
     },
     {
-      "id": "b54e4036e3",
+      "id": "5d7fcfc744",
       "category": "hot",
-      "title": "442评2026百大球员：凯恩第1，亚马尔第2，梅西第20，C罗未上榜",
+      "title": "英超占一半！2026年终身价TOP100：19岁亚马尔2.5亿领衔 33人上亿",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2ed061eab6cnative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f434e0f39anative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927998+00:00",
+      "time_iso": "2026-12-26T18:43:53.067493+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,8 +45,32 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644896476.html",
       "team": "",
-      "time": "1分钟前",
+      "time": "5小时前",
       "time_iso": "2026-12-26T12:48:15.925291+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "b54e4036e3",
+      "category": "hot",
+      "title": "442评2026百大球员：凯恩第1，亚马尔第2，梅西第20，C罗未上榜",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2ed061eab6cnative.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-26T18:43:53.067538+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "aa6ea53671",
+      "category": "hot",
+      "title": "恩古莫哈：坚信自己未来能拿金球；未来5年想冲击世界杯欧冠",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644854242.html",
+      "team": "",
+      "time": "5小时前",
+      "time_iso": "2026-12-26T12:48:15.925445+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -58,31 +82,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e0bdd27ecbnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.928791+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "aa6ea53671",
-      "category": "hot",
-      "title": "恩古莫哈：坚信自己未来能拿金球；未来5年想冲击世界杯欧冠",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644854242.html",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:15.925445+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "0f3d6c335a",
-      "category": "hot",
-      "title": "卫报评2026足坛百大球星：凯恩力压亚马尔登顶，梅西第9，C罗第60",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cd8485d03bnative.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.928809+00:00",
+      "time_iso": "2026-12-26T18:43:53.068184+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -99,6 +99,18 @@
       "is_hot": false
     },
     {
+      "id": "0f3d6c335a",
+      "category": "hot",
+      "title": "卫报评2026足坛百大球星：凯恩力压亚马尔登顶，梅西第9，C罗第60",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cd8485d03bnative.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-26T18:43:53.068201+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
       "id": "76a0d00d86",
       "category": "hot",
       "title": "传奇还在继续！梅罗2026表现：C罗51场35球3助，梅西51场41球21助",
@@ -106,7 +118,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f26bacdfd8native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.928868+00:00",
+      "time_iso": "2026-12-26T18:43:53.068269+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -118,7 +130,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2db89ca4eabnative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.928953+00:00",
+      "time_iso": "2026-12-26T18:43:53.068351+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -130,7 +142,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2d93291159bnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.928972+00:00",
+      "time_iso": "2026-12-26T18:43:53.068404+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -142,7 +154,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.929273+00:00",
+      "time_iso": "2026-12-26T18:43:53.068668+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -154,7 +166,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.929528+00:00",
+      "time_iso": "2026-12-26T18:43:53.068912+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -166,7 +178,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2ad5286c918native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.929735+00:00",
+      "time_iso": "2026-12-26T18:43:53.069125+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -177,7 +189,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b15c08d847native.htm",
       "team": "ARG",
-      "time": "12小时前",
+      "time": "18小时前",
       "time_iso": "2026-12-25T23:50:13.791801+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -189,7 +201,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2adb8593d48native.htm",
       "team": "ARG",
-      "time": "23小时前",
+      "time": "1天前",
       "time_iso": "2026-12-25T13:29:31.643102+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -286,7 +298,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f8712d04b0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927099+00:00",
+      "time_iso": "2026-12-26T18:43:53.066304+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -298,7 +310,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2a89b7253a7native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927232+00:00",
+      "time_iso": "2026-12-26T18:43:53.066428+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -310,7 +322,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c82877bc36native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927301+00:00",
+      "time_iso": "2026-12-26T18:43:53.066498+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -322,7 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d226a0d751native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927505+00:00",
+      "time_iso": "2026-12-26T18:43:53.066680+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -334,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c864cd5b63native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927526+00:00",
+      "time_iso": "2026-12-26T18:43:53.066704+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -346,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b796a111efnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927554+00:00",
+      "time_iso": "2026-12-26T18:43:53.066734+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c841635432native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927590+00:00",
+      "time_iso": "2026-12-26T18:43:53.066775+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927610+00:00",
+      "time_iso": "2026-12-26T18:43:53.066796+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927629+00:00",
+      "time_iso": "2026-12-26T18:43:53.066817+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,19 +406,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927646+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "9712ee1ae6",
-      "category": "hot",
-      "title": "北青：中国女足将在明年面临奥预赛与世界杯双重考验",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1ccd6dac0afnative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-26T12:48:10.927661+00:00",
+      "time_iso": "2026-12-26T18:43:53.066834+00:00",
       "source": "直播吧",
       "is_hot": false
     }
