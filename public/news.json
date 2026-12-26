@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T05:34:45.118523+00:00",
-  "count": 36,
+  "updated_at": "2026-12-26T12:48:15.925694+00:00",
+  "count": 34,
   "articles": [
     {
       "id": "5d7fcfc744",
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f434e0f39anative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.845339+00:00",
+      "time_iso": "2026-12-26T12:48:10.927969+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -21,7 +21,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644849961.html",
       "team": "BRA",
-      "time": "1分钟前",
+      "time": "7小时前",
       "time_iso": "2026-12-26T05:34:45.118233+00:00",
       "source": "虎扑",
       "is_hot": true
@@ -34,21 +34,21 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2ed061eab6cnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.845513+00:00",
+      "time_iso": "2026-12-26T12:48:10.927998+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "394092a5cd",
+      "id": "096389553e",
       "category": "hot",
-      "title": "电讯报评2026年英超球员前30：哈兰德/赖斯前二，B费落选",
+      "title": "亚足联官方：世预赛36强赛抽签将于2027年5月11日进行",
       "summary": "",
-      "url": "https://bbs.hupu.com/644849601.html",
+      "url": "https://bbs.hupu.com/644896476.html",
       "team": "",
-      "time": "2天前",
-      "time_iso": "2026-12-23T11:20:26.494701+00:00",
+      "time": "1分钟前",
+      "time_iso": "2026-12-26T12:48:15.925291+00:00",
       "source": "虎扑",
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "3890ecb3d4",
@@ -58,7 +58,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e0bdd27ecbnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.846623+00:00",
+      "time_iso": "2026-12-26T12:48:10.928791+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -70,7 +70,7 @@
       "url": "https://bbs.hupu.com/644854242.html",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:45.118035+00:00",
+      "time_iso": "2026-12-26T12:48:15.925445+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -82,7 +82,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cd8485d03bnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.846653+00:00",
+      "time_iso": "2026-12-26T12:48:10.928809+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -93,7 +93,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644829856.html",
       "team": "USA",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-24T08:38:44.455702+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -106,21 +106,9 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f26bacdfd8native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.846729+00:00",
+      "time_iso": "2026-12-26T12:48:10.928868+00:00",
       "source": "直播吧",
       "is_hot": true
-    },
-    {
-      "id": "6800a6d931",
-      "category": "hot",
-      "title": "纳格尔斯曼世界杯期间带其母亲+妻子享受特权，队内极为不满",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644859335.html",
-      "team": "",
-      "time": "2天前",
-      "time_iso": "2026-12-23T11:20:26.494420+00:00",
-      "source": "虎扑",
-      "is_hot": false
     },
     {
       "id": "12eb26e4bd",
@@ -130,21 +118,9 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2db89ca4eabnative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.846866+00:00",
+      "time_iso": "2026-12-26T12:48:10.928953+00:00",
       "source": "直播吧",
       "is_hot": true
-    },
-    {
-      "id": "72a8330fc7",
-      "category": "hot",
-      "title": "2026年足坛身价涨幅榜：迪奥曼德涨7500万欧居首，奥利塞第2",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644849831.html",
-      "team": "",
-      "time": "2天前",
-      "time_iso": "2026-12-23T11:20:26.494662+00:00",
-      "source": "虎扑",
-      "is_hot": false
     },
     {
       "id": "f813fd2611",
@@ -154,7 +130,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2d93291159bnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.846896+00:00",
+      "time_iso": "2026-12-26T12:48:10.928972+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -166,7 +142,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.847336+00:00",
+      "time_iso": "2026-12-26T12:48:10.929273+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -178,7 +154,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.847784+00:00",
+      "time_iso": "2026-12-26T12:48:10.929528+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -190,7 +166,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2ad5286c918native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.848103+00:00",
+      "time_iso": "2026-12-26T12:48:10.929735+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -201,7 +177,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b15c08d847native.htm",
       "team": "ARG",
-      "time": "5小时前",
+      "time": "12小时前",
       "time_iso": "2026-12-25T23:50:13.791801+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -213,7 +189,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2adb8593d48native.htm",
       "team": "ARG",
-      "time": "16小时前",
+      "time": "23小时前",
       "time_iso": "2026-12-25T13:29:31.643102+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -225,7 +201,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d21456b101native.htm",
       "team": "BRA",
-      "time": "23小时前",
+      "time": "1天前",
       "time_iso": "2026-12-25T05:39:32.892178+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -261,7 +237,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b9d9a7ed35native.htm",
       "team": "BRA",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-24T08:38:41.817224+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -273,7 +249,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b7eae69a56native.htm",
       "team": "ESP",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-24T08:38:41.817264+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -285,7 +261,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c86a820c08native.htm",
       "team": "BRA",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-24T08:38:41.817537+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -303,16 +279,16 @@
       "is_hot": true
     },
     {
-      "id": "b745e4d74d",
+      "id": "27e758a7b5",
       "category": "hot",
-      "title": "卫报2026百大球星41-70：C罗排在第60，萨拉赫64、维尔茨66",
+      "title": "朱艺：FIFA要求转会窗口至少8周，因此开赛后中超球队还能引援",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b2a3b49371native.htm",
-      "team": "GER",
-      "time": "2天前",
-      "time_iso": "2026-12-23T11:20:24.759513+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f8712d04b0native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-26T12:48:10.927099+00:00",
       "source": "直播吧",
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "9b91bafd6e",
@@ -322,7 +298,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2a89b7253a7native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.844281+00:00",
+      "time_iso": "2026-12-26T12:48:10.927232+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -334,19 +310,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c82877bc36native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.844516+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "9ce9efa2dc",
-      "category": "hot",
-      "title": "登录北京国安足球俱乐部小程序，查收你的2026主场观赛数据",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e0fd5515c5native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.844692+00:00",
+      "time_iso": "2026-12-26T12:48:10.927301+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +322,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d226a0d751native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.844819+00:00",
+      "time_iso": "2026-12-26T12:48:10.927505+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c864cd5b63native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.844854+00:00",
+      "time_iso": "2026-12-26T12:48:10.927526+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b796a111efnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.844898+00:00",
+      "time_iso": "2026-12-26T12:48:10.927554+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c841635432native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.844956+00:00",
+      "time_iso": "2026-12-26T12:48:10.927590+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.844987+00:00",
+      "time_iso": "2026-12-26T12:48:10.927610+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.845019+00:00",
+      "time_iso": "2026-12-26T12:48:10.927629+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -430,7 +394,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
       "team": "CAN",
       "time": "1分钟前",
-      "time_iso": "2026-12-26T05:34:41.845044+00:00",
+      "time_iso": "2026-12-26T12:48:10.927646+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "9712ee1ae6",
+      "category": "hot",
+      "title": "北青：中国女足将在明年面临奥预赛与世界杯双重考验",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1ccd6dac0afnative.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-26T12:48:10.927661+00:00",
       "source": "直播吧",
       "is_hot": false
     }
