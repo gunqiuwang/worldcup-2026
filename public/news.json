@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T18:46:43.597651+00:00",
-  "count": 39,
+  "updated_at": "2026-12-27T23:39:26.363614+00:00",
+  "count": 40,
   "articles": [
     {
       "id": "bf7708b23f",
@@ -10,7 +10,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b312e7b71ddbnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.718423+00:00",
+      "time_iso": "2026-12-27T23:39:23.561898+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -27,30 +27,6 @@
       "is_hot": true
     },
     {
-      "id": "4be274b99f",
-      "category": "hot",
-      "title": "2026年德转球员浏览量排名：C罗居首，梅西次席，亚马尔第三",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b30875ab5450native.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.718859+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "f65f3c6987",
-      "category": "hot",
-      "title": "纳格尔斯曼世界杯期间不跟球员面谈，被淘汰直接第一个溜了",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644859373.html",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:43.597128+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
       "id": "9e29ef4d8b",
       "category": "hot",
       "title": "被低估？阿斯：维尼修斯2026年进33球，超越登贝莱、小蜘蛛等球星",
@@ -58,67 +34,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2fe161357efnative.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.718918+00:00",
+      "time_iso": "2026-12-27T23:39:23.562285+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "e00adc3177",
+      "id": "9a0659531e",
       "category": "hot",
-      "title": "图片报：克洛普在德国国家队的宏大抱负，是打造国家归属感",
+      "title": "法足协主席和因凡蒂诺还有私人恩怨，此次FIFA大选有其影响",
       "summary": "",
-      "url": "https://bbs.hupu.com/644859126.html",
-      "team": "GER",
-      "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:43.597201+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "5d7fcfc744",
-      "category": "hot",
-      "title": "英超占一半！2026年终身价TOP100：19岁亚马尔2.5亿领衔 33人上亿",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f434e0f39anative.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.718983+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "f5078471c1",
-      "category": "hot",
-      "title": "苏丹申请直通2030年世界杯正赛，已获非洲足联主席支持",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644894548.html",
+      "url": "https://bbs.hupu.com/644887805.html",
       "team": "",
-      "time": "5小时前",
-      "time_iso": "2026-12-27T12:59:05.699165+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "b54e4036e3",
-      "category": "hot",
-      "title": "442评2026百大球员：凯恩第1，亚马尔第2，梅西第20，C罗未上榜",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2ed061eab6cnative.htm",
-      "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.719027+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "a083a6261d",
-      "category": "hot",
-      "title": "阿斯：FIFA未对内格雷拉案立案，但欧足联可禁止巴萨踢欧冠",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644888574.html",
-      "team": "",
-      "time": "5小时前",
-      "time_iso": "2026-12-27T12:59:05.699455+00:00",
+      "time_iso": "2026-12-27T23:39:26.363088+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -130,19 +58,67 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b3132f4074f3native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.719153+00:00",
+      "time_iso": "2026-12-27T23:39:23.562546+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "17d3dd751a",
+      "id": "f65f3c6987",
       "category": "hot",
-      "title": "半决赛+决赛连续破门，马内当选沙超杯最佳球员",
+      "title": "纳格尔斯曼世界杯期间不跟球员面谈，被淘汰直接第一个溜了",
       "summary": "",
-      "url": "https://bbs.hupu.com/644874668.html",
+      "url": "https://bbs.hupu.com/644859373.html",
       "team": "",
-      "time": "5小时前",
-      "time_iso": "2026-12-27T12:59:05.699590+00:00",
+      "time": "4小时前",
+      "time_iso": "2026-12-27T18:46:43.597128+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "5d7fcfc744",
+      "category": "hot",
+      "title": "英超占一半！2026年终身价TOP100：19岁亚马尔2.5亿领衔 33人上亿",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f434e0f39anative.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-27T23:39:23.562711+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "e00adc3177",
+      "category": "hot",
+      "title": "图片报：克洛普在德国国家队的宏大抱负，是打造国家归属感",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644859126.html",
+      "team": "GER",
+      "time": "4小时前",
+      "time_iso": "2026-12-27T18:46:43.597201+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "b54e4036e3",
+      "category": "hot",
+      "title": "442评2026百大球员：凯恩第1，亚马尔第2，梅西第20，C罗未上榜",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2ed061eab6cnative.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-27T23:39:23.562784+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "f5078471c1",
+      "category": "hot",
+      "title": "苏丹申请直通2030年世界杯正赛，已获非洲足联主席支持",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644894548.html",
+      "team": "",
+      "time": "10小时前",
+      "time_iso": "2026-12-27T12:59:05.699165+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -154,19 +130,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2e0bdd27ecbnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.719776+00:00",
+      "time_iso": "2026-12-27T23:39:23.563247+00:00",
       "source": "直播吧",
       "is_hot": true
     },
     {
-      "id": "8b9e1a779b",
+      "id": "a083a6261d",
       "category": "hot",
-      "title": "意甲2026年射手榜：马伦28球居首，其余球员均不超过19球",
+      "title": "阿斯：FIFA未对内格雷拉案立案，但欧足联可禁止巴萨踢欧冠",
       "summary": "",
-      "url": "https://bbs.hupu.com/644934758.html",
+      "url": "https://bbs.hupu.com/644888574.html",
       "team": "",
-      "time": "19小时前",
-      "time_iso": "2026-12-26T23:30:37.606175+00:00",
+      "time": "10小时前",
+      "time_iso": "2026-12-27T12:59:05.699455+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -178,7 +154,55 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cd8485d03bnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.719798+00:00",
+      "time_iso": "2026-12-27T23:39:23.563274+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "17d3dd751a",
+      "category": "hot",
+      "title": "半决赛+决赛连续破门，马内当选沙超杯最佳球员",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644874668.html",
+      "team": "",
+      "time": "10小时前",
+      "time_iso": "2026-12-27T12:59:05.699590+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "4be274b99f",
+      "category": "hot",
+      "title": "2026年德转球员浏览量排名：C罗居首，梅西次席，亚马尔第三",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b30875ab5450native.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-27T23:39:23.563367+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "8b9e1a779b",
+      "category": "hot",
+      "title": "意甲2026年射手榜：马伦28球居首，其余球员均不超过19球",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644934758.html",
+      "team": "",
+      "time": "1天前",
+      "time_iso": "2026-12-26T23:30:37.606175+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "76a0d00d86",
+      "category": "hot",
+      "title": "传奇还在继续！梅罗2026表现：C罗51场35球3助，梅西51场41球21助",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f26bacdfd8native.htm",
+      "team": "ARG",
+      "time": "1分钟前",
+      "time_iso": "2026-12-27T23:39:23.563432+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -195,14 +219,14 @@
       "is_hot": false
     },
     {
-      "id": "76a0d00d86",
+      "id": "c73169e424",
       "category": "hot",
-      "title": "传奇还在继续！梅罗2026表现：C罗51场35球3助，梅西51场41球21助",
+      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f26bacdfd8native.htm",
-      "team": "ARG",
+      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
+      "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.719902+00:00",
+      "time_iso": "2026-12-27T23:39:23.563980+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -219,30 +243,6 @@
       "is_hot": false
     },
     {
-      "id": "f813fd2611",
-      "category": "hot",
-      "title": "2026年助攻榜：奥利塞35助居首，亚马尔次席、梅西第九",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2d93291159bnative.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.720034+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "c73169e424",
-      "category": "hot",
-      "title": "西班牙女足世界杯冠军成员加盟沙特后删除与妻子合照，引发争议",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
-      "team": "ESP",
-      "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.720352+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
       "id": "72431c421f",
       "category": "hot",
       "title": "森保一谈世界杯遭巴西逆转：真的很不甘心，当时应该防得更积极些",
@@ -250,7 +250,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.720709+00:00",
+      "time_iso": "2026-12-27T23:39:23.564384+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -262,7 +262,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2ad5286c918native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.721029+00:00",
+      "time_iso": "2026-12-27T23:39:23.564786+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "f813fd2611",
+      "category": "hot",
+      "title": "2026年助攻榜：奥利塞35助居首，亚马尔次席、梅西第九",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2d93291159bnative.htm",
+      "team": "ESP",
+      "time": "4小时前",
+      "time_iso": "2026-12-27T18:46:41.720034+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -273,7 +285,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2db89ca4eabnative.htm",
       "team": "ARG",
-      "time": "19小时前",
+      "time": "1天前",
       "time_iso": "2026-12-26T23:30:35.537034+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -315,30 +327,6 @@
       "is_hot": true
     },
     {
-      "id": "7ef22919b2",
-      "category": "hot",
-      "title": "塞梅尼奥：世界杯交手时，贝林厄姆说我应该为英格兰踢球",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2cde11b3b26native.htm",
-      "team": "ENG",
-      "time": "2天前",
-      "time_iso": "2026-12-24T22:42:28.506898+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "e2685a7999",
-      "category": "hot",
-      "title": "梅西和帕雷德斯获2026年足球项目奥林匹亚奖，后者上台领奖",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-22/6b29dd4357a1anative.htm",
-      "team": "ARG",
-      "time": "2天前",
-      "time_iso": "2026-12-24T22:42:28.507812+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
       "id": "2a80bc049d",
       "category": "hot",
       "title": "17岁万项：梦想是带领中国队进世界杯 夺冠弥补去年全运会的遗憾",
@@ -346,7 +334,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b30e54b2f22dnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717194+00:00",
+      "time_iso": "2026-12-27T23:39:23.560281+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -358,7 +346,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b2b2d869f4d5native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717335+00:00",
+      "time_iso": "2026-12-27T23:39:23.560440+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -370,7 +358,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f8712d04b0native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717370+00:00",
+      "time_iso": "2026-12-27T23:39:23.560500+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -382,7 +370,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2a89b7253a7native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717406+00:00",
+      "time_iso": "2026-12-27T23:39:23.560547+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -394,7 +382,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c82877bc36native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717501+00:00",
+      "time_iso": "2026-12-27T23:39:23.560650+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -406,7 +394,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b306ebbd6cb7native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717759+00:00",
+      "time_iso": "2026-12-27T23:39:23.560903+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -418,7 +406,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2d226a0d751native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717827+00:00",
+      "time_iso": "2026-12-27T23:39:23.560971+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -430,7 +418,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c864cd5b63native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717862+00:00",
+      "time_iso": "2026-12-27T23:39:23.561007+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -442,7 +430,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b796a111efnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717900+00:00",
+      "time_iso": "2026-12-27T23:39:23.561057+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -454,7 +442,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-24/6b2c841635432native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717937+00:00",
+      "time_iso": "2026-12-27T23:39:23.561105+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -466,7 +454,31 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-14/6b1ff0ab3c649native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-27T18:46:41.717967+00:00",
+      "time_iso": "2026-12-27T23:39:23.561138+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "0c00b0af96",
+      "category": "hot",
+      "title": "女子足协杯淘汰赛将于12月14日至20日在肇庆市新区体育中心举行",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1e36aee565anative.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-27T23:39:23.561171+00:00",
+      "source": "直播吧",
+      "is_hot": false
+    },
+    {
+      "id": "f72c603f62",
+      "category": "hot",
+      "title": "马德兴列外媒看女足世界杯抽签：加拿大和意大利也都觉得是好签",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1d2141cd838native.htm",
+      "team": "CAN",
+      "time": "1分钟前",
+      "time_iso": "2026-12-27T23:39:23.561199+00:00",
       "source": "直播吧",
       "is_hot": false
     }
