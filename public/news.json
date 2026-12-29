@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-29T17:50:45.669201+00:00",
+  "updated_at": "2026-12-29T23:23:46.787345+00:00",
   "count": 41,
   "articles": [
     {
-      "id": "7fba678780",
+      "id": "20ec16d7a5",
       "category": "hot",
-      "title": "金球效应！德转英国区2026浏览榜：凯恩居首 C罗、萨卡、梅西前四",
+      "title": "哈兰德英超单场比赛0射正，2026年3月之后首次",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b338c2a048abnative.htm",
-      "team": "ARG",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-30/6b3434466a260native.htm",
+      "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.960261+00:00",
+      "time_iso": "2026-12-29T23:23:44.707026+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -27,14 +27,14 @@
       "is_hot": true
     },
     {
-      "id": "123989a006",
+      "id": "7fba678780",
       "category": "hot",
-      "title": "2026环足奖汇总：C罗获“最伟大”奖，亚马尔赛季MVP，巴黎揽5奖",
+      "title": "金球效应！德转英国区2026浏览榜：凯恩居首 C罗、萨卡、梅西前四",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b32e886b6186native.htm",
-      "team": "ESP",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b338c2a048abnative.htm",
+      "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.960761+00:00",
+      "time_iso": "2026-12-29T23:23:44.707361+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -46,7 +46,31 @@
       "url": "https://bbs.hupu.com/644994853.html",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:45.668445+00:00",
+      "time_iso": "2026-12-29T23:23:46.786850+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "123989a006",
+      "category": "hot",
+      "title": "2026环足奖汇总：C罗获“最伟大”奖，亚马尔赛季MVP，巴黎揽5奖",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b32e886b6186native.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-29T23:23:44.707798+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "3acf31668a",
+      "category": "hot",
+      "title": "2026年国际转会佣金超13亿美元，有位经纪人一人赚了5150万",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644962374.html",
+      "team": "",
+      "time": "21小时前",
+      "time_iso": "2026-12-29T01:43:05.935590+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -58,31 +82,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b33b312233afnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.961076+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "3acf31668a",
-      "category": "hot",
-      "title": "2026年国际转会佣金超13亿美元，有位经纪人一人赚了5150万",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644962374.html",
-      "team": "",
-      "time": "16小时前",
-      "time_iso": "2026-12-29T01:43:05.935590+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "6a996d35b2",
-      "category": "hot",
-      "title": "劳塔罗：世界杯绝杀英格兰将被铭记 如果穿上阿根廷10号会很高兴",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b33776d689dcnative.htm",
-      "team": "ARG",
-      "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.961537+00:00",
+      "time_iso": "2026-12-29T23:23:44.708113+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -99,14 +99,14 @@
       "is_hot": false
     },
     {
-      "id": "5d7fcfc744",
+      "id": "6a996d35b2",
       "category": "hot",
-      "title": "英超占一半！2026年终身价TOP100：19岁亚马尔2.5亿领衔 33人上亿",
+      "title": "劳塔罗：世界杯绝杀英格兰将被铭记 如果穿上阿根廷10号会很高兴",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f434e0f39anative.htm",
-      "team": "ESP",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b33776d689dcnative.htm",
+      "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.961936+00:00",
+      "time_iso": "2026-12-29T23:23:44.708486+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -123,14 +123,14 @@
       "is_hot": false
     },
     {
-      "id": "b54e4036e3",
+      "id": "5d7fcfc744",
       "category": "hot",
-      "title": "442评2026百大球员：凯恩第1，亚马尔第2，梅西第20，C罗未上榜",
+      "title": "英超占一半！2026年终身价TOP100：19岁亚马尔2.5亿领衔 33人上亿",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2ed061eab6cnative.htm",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f434e0f39anative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.961976+00:00",
+      "time_iso": "2026-12-29T23:23:44.708919+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -141,8 +141,32 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644859373.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-27T18:46:43.597128+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
+      "id": "b54e4036e3",
+      "category": "hot",
+      "title": "442评2026百大球员：凯恩第1，亚马尔第2，梅西第20，C罗未上榜",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2ed061eab6cnative.htm",
+      "team": "ESP",
+      "time": "1分钟前",
+      "time_iso": "2026-12-29T23:23:44.708969+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "e00adc3177",
+      "category": "hot",
+      "title": "图片报：克洛普在德国国家队的宏大抱负，是打造国家归属感",
+      "summary": "",
+      "url": "https://bbs.hupu.com/644859126.html",
+      "team": "GER",
+      "time": "2天前",
+      "time_iso": "2026-12-27T18:46:43.597201+00:00",
       "source": "虎扑",
       "is_hot": false
     },
@@ -154,31 +178,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b3390abf1177native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.962015+00:00",
-      "source": "直播吧",
-      "is_hot": true
-    },
-    {
-      "id": "e00adc3177",
-      "category": "hot",
-      "title": "图片报：克洛普在德国国家队的宏大抱负，是打造国家归属感",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644859126.html",
-      "team": "GER",
-      "time": "1天前",
-      "time_iso": "2026-12-27T18:46:43.597201+00:00",
-      "source": "虎扑",
-      "is_hot": false
-    },
-    {
-      "id": "ff07f63d58",
-      "category": "hot",
-      "title": "还有一场！OPTA：B费2026自然年助攻19次 创2022年梅西20次后最高",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b325f3e9e252native.htm",
-      "team": "ARG",
-      "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.962112+00:00",
+      "time_iso": "2026-12-29T23:23:44.709027+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -202,7 +202,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b32ea61ef948native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.962173+00:00",
+      "time_iso": "2026-12-29T23:23:44.709173+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -226,7 +226,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b31ec7f03bb1native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.962247+00:00",
+      "time_iso": "2026-12-29T23:23:44.709226+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -250,7 +250,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b2a34f1efd6fnative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.962273+00:00",
+      "time_iso": "2026-12-29T23:23:44.709247+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -274,7 +274,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b31c3a1e7730native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.962306+00:00",
+      "time_iso": "2026-12-29T23:23:44.709273+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -286,7 +286,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b312e080ec2enative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.962456+00:00",
+      "time_iso": "2026-12-29T23:23:44.709413+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -298,7 +298,19 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
       "team": "BRA",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.963245+00:00",
+      "time_iso": "2026-12-29T23:23:44.710126+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "ff07f63d58",
+      "category": "hot",
+      "title": "还有一场！OPTA：B费2026自然年助攻19次 创2022年梅西20次后最高",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b325f3e9e252native.htm",
+      "team": "ARG",
+      "time": "5小时前",
+      "time_iso": "2026-12-29T17:50:43.962112+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -309,7 +321,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b30875ab5450native.htm",
       "team": "ESP",
-      "time": "8小时前",
+      "time": "14小时前",
       "time_iso": "2026-12-29T09:22:03.733644+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -321,7 +333,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b32447357cf6native.htm",
       "team": "ESP",
-      "time": "16小时前",
+      "time": "21小时前",
       "time_iso": "2026-12-29T01:43:04.056888+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -333,7 +345,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f26bacdfd8native.htm",
       "team": "ARG",
-      "time": "16小时前",
+      "time": "21小时前",
       "time_iso": "2026-12-29T01:43:04.058414+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -345,7 +357,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
-      "time": "16小时前",
+      "time": "21小时前",
       "time_iso": "2026-12-29T01:43:04.058788+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -429,7 +441,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-25/6b2d93291159bnative.htm",
       "team": "ESP",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-27T18:46:41.720034+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -454,7 +466,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b3369b01bc92native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.958759+00:00",
+      "time_iso": "2026-12-29T23:23:44.706007+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -466,7 +478,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b3368603e743native.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.958843+00:00",
+      "time_iso": "2026-12-29T23:23:44.706085+00:00",
       "source": "直播吧",
       "is_hot": false
     },
@@ -478,19 +490,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b33670107ffenative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.958881+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "c8021bb4ac",
-      "category": "hot",
-      "title": "2026，我会怎样记住你？重温中国足球这一年，为2027抽一支新年签",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b2a3b49d2069native.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-29T17:50:43.958930+00:00",
+      "time_iso": "2026-12-29T23:23:44.706115+00:00",
       "source": "直播吧",
       "is_hot": false
     }
