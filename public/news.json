@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-30T21:57:20.039748+00:00",
+  "updated_at": "2026-12-31T02:25:49.844933+00:00",
   "count": 40,
   "articles": [
     {
-      "id": "5dac77be05",
+      "id": "18c781eed4",
       "category": "hot",
-      "title": "届时年满38岁！前球员：内马尔说要踢到2030年，参加第五届世界杯",
+      "title": "国际体育新闻协会2026最佳男运动员：凯恩第2 梅西第6 亚马尔第8",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-30/6b3513754a0f3native.htm",
-      "team": "BRA",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-31/6b35a0091d433native.htm",
+      "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.374803+00:00",
+      "time_iso": "2026-12-31T02:25:48.017898+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -27,6 +27,30 @@
       "is_hot": true
     },
     {
+      "id": "5dac77be05",
+      "category": "hot",
+      "title": "届时年满38岁！前球员：内马尔说要踢到2030年，参加第五届世界杯",
+      "summary": "",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-30/6b3513754a0f3native.htm",
+      "team": "BRA",
+      "time": "1分钟前",
+      "time_iso": "2026-12-31T02:25:48.017970+00:00",
+      "source": "直播吧",
+      "is_hot": true
+    },
+    {
+      "id": "5bded6cbfb",
+      "category": "hot",
+      "title": "新华社评2026中国体育十大新闻：国足创佳绩、英博夺冠在列",
+      "summary": "",
+      "url": "https://bbs.hupu.com/645009522.html",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-31T02:25:49.844107+00:00",
+      "source": "虎扑",
+      "is_hot": false
+    },
+    {
       "id": "8c9d391b24",
       "category": "hot",
       "title": "2026五大联赛球员总助攻榜：奥利塞35次领跑 亚马尔、B费列二三",
@@ -34,7 +58,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-30/6b3462aeb99d9native.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.375629+00:00",
+      "time_iso": "2026-12-31T02:25:48.018804+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -45,7 +69,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644990367.html",
       "team": "",
-      "time": "1分钟前",
+      "time": "4小时前",
       "time_iso": "2026-12-30T21:57:20.039283+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -58,7 +82,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b33b312233afnative.htm",
       "team": "ESP",
       "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.375668+00:00",
+      "time_iso": "2026-12-31T02:25:48.019046+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -69,7 +93,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644988247.html",
       "team": "",
-      "time": "1分钟前",
+      "time": "4小时前",
       "time_iso": "2026-12-30T21:57:20.039386+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -82,7 +106,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b3390abf1177native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.375864+00:00",
+      "time_iso": "2026-12-31T02:25:48.019080+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -93,7 +117,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644972665.html",
       "team": "",
-      "time": "7小时前",
+      "time": "12小时前",
       "time_iso": "2026-12-30T14:00:57.104976+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -106,7 +130,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b338c2a048abnative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.375884+00:00",
+      "time_iso": "2026-12-31T02:25:48.019106+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -117,7 +141,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/645011505.html",
       "team": "",
-      "time": "16小时前",
+      "time": "20小时前",
       "time_iso": "2026-12-30T05:56:41.197796+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -130,7 +154,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b31ec7f03bb1native.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.376007+00:00",
+      "time_iso": "2026-12-31T02:25:48.019261+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -141,7 +165,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644945048.html",
       "team": "",
-      "time": "16小时前",
+      "time": "20小时前",
       "time_iso": "2026-12-30T05:56:41.197986+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -154,7 +178,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b2a34f1efd6fnative.htm",
       "team": "ARG",
       "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.376025+00:00",
+      "time_iso": "2026-12-31T02:25:48.019289+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -165,7 +189,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644994853.html",
       "team": "",
-      "time": "22小时前",
+      "time": "1天前",
       "time_iso": "2026-12-29T23:23:46.786850+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -178,7 +202,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b312e080ec2enative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.376119+00:00",
+      "time_iso": "2026-12-31T02:25:48.019430+00:00",
       "source": "直播吧",
       "is_hot": true
     },
@@ -189,7 +213,7 @@
       "summary": "",
       "url": "https://bbs.hupu.com/644962374.html",
       "team": "",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-29T01:43:05.935590+00:00",
       "source": "虎扑",
       "is_hot": false
@@ -201,7 +225,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b31c3a1e7730native.htm",
       "team": "ARG",
-      "time": "7小时前",
+      "time": "12小时前",
       "time_iso": "2026-12-30T14:00:55.029832+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -225,22 +249,10 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-30/6b346977da119native.htm",
       "team": "ESP",
-      "time": "16小时前",
+      "time": "20小时前",
       "time_iso": "2026-12-30T05:56:39.104491+00:00",
       "source": "直播吧",
       "is_hot": true
-    },
-    {
-      "id": "9a0659531e",
-      "category": "hot",
-      "title": "法足协主席和因凡蒂诺还有私人恩怨，此次FIFA大选有其影响",
-      "summary": "",
-      "url": "https://bbs.hupu.com/644887805.html",
-      "team": "",
-      "time": "2天前",
-      "time_iso": "2026-12-27T23:39:26.363088+00:00",
-      "source": "虎扑",
-      "is_hot": false
     },
     {
       "id": "5d7fcfc744",
@@ -249,7 +261,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f434e0f39anative.htm",
       "team": "ESP",
-      "time": "16小时前",
+      "time": "20小时前",
       "time_iso": "2026-12-30T05:56:39.105495+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -261,7 +273,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b32ea61ef948native.htm",
       "team": "",
-      "time": "16小时前",
+      "time": "20小时前",
       "time_iso": "2026-12-30T05:56:39.105715+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -273,7 +285,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-21/6b28dfca12b93native.htm",
       "team": "BRA",
-      "time": "16小时前",
+      "time": "20小时前",
       "time_iso": "2026-12-30T05:56:39.106786+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -285,7 +297,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-30/6b3434466a260native.htm",
       "team": "",
-      "time": "22小时前",
+      "time": "1天前",
       "time_iso": "2026-12-29T23:23:44.707026+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -297,7 +309,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b32e886b6186native.htm",
       "team": "ESP",
-      "time": "22小时前",
+      "time": "1天前",
       "time_iso": "2026-12-29T23:23:44.707798+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -309,7 +321,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-29/6b33776d689dcnative.htm",
       "team": "ARG",
-      "time": "22小时前",
+      "time": "1天前",
       "time_iso": "2026-12-29T23:23:44.708486+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -321,7 +333,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2ed061eab6cnative.htm",
       "team": "ESP",
-      "time": "22小时前",
+      "time": "1天前",
       "time_iso": "2026-12-29T23:23:44.708969+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -357,7 +369,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-28/6b32447357cf6native.htm",
       "team": "ESP",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-29T01:43:04.056888+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -369,7 +381,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-26/6b2f26bacdfd8native.htm",
       "team": "ARG",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-29T01:43:04.058414+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -381,7 +393,7 @@
       "summary": "",
       "url": "https://news.zhibo8.com/zuqiu/2026-08-26/6a8efdd06f238native.htm",
       "team": "ESP",
-      "time": "1天前",
+      "time": "2天前",
       "time_iso": "2026-12-29T01:43:04.058788+00:00",
       "source": "直播吧",
       "is_hot": true
@@ -435,28 +447,28 @@
       "is_hot": true
     },
     {
-      "id": "6909adee66",
+      "id": "8d074f5f48",
       "category": "hot",
-      "title": "亚马尔和拉菲尼亚在2026年的巴萨参与进球数均达35＋，与MSN并肩",
+      "title": "2026联赛场均上座人数:多特居首 仁魔皇+米兰双雄列前6 大连第11",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-27/6b3132f4074f3native.htm",
-      "team": "ESP",
-      "time": "2天前",
-      "time_iso": "2026-12-27T23:39:23.562546+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-31/6b35acd050843native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-31T02:25:48.015638+00:00",
       "source": "直播吧",
-      "is_hot": true
+      "is_hot": false
     },
     {
-      "id": "4c30ad32c3",
+      "id": "b8b57e798c",
       "category": "hot",
-      "title": "维尼修斯：我梦想为巴西赢得世界杯，但最大的梦想还是回弗拉门戈",
+      "title": "2026中国足球上座榜：京沪德比64118人居首，128场超4万",
       "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2ad5286c918native.htm",
-      "team": "BRA",
-      "time": "2天前",
-      "time_iso": "2026-12-27T23:39:23.564786+00:00",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-31/6b357157eda61native.htm",
+      "team": "",
+      "time": "1分钟前",
+      "time_iso": "2026-12-31T02:25:48.015760+00:00",
       "source": "直播吧",
-      "is_hot": true
+      "is_hot": false
     },
     {
       "id": "3eb51e7679",
@@ -466,19 +478,7 @@
       "url": "https://news.zhibo8.com/zuqiu/2026-12-31/6b356d3bbca3fnative.htm",
       "team": "",
       "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.373243+00:00",
-      "source": "直播吧",
-      "is_hot": false
-    },
-    {
-      "id": "788f081c8f",
-      "category": "hot",
-      "title": "终结罢训？FIFA新规：球员罢训罢赛逼宫转会，最高可罚6个月工资",
-      "summary": "",
-      "url": "https://news.zhibo8.com/zuqiu/2026-12-30/6b34c35ac883cnative.htm",
-      "team": "",
-      "time": "1分钟前",
-      "time_iso": "2026-12-30T21:57:18.373426+00:00",
+      "time_iso": "2026-12-31T02:25:48.015817+00:00",
       "source": "直播吧",
       "is_hot": false
     }
